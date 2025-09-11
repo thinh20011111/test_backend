@@ -105,7 +105,7 @@ GEM
       aws-sigv4 (~> 1.5)
     aws-sigv4 (1.11.0)
       aws-eventstream (~> 1, >= 1.0.2)
-    base64 (0.2.0)
+    base64 (0.3.0)
     bcp47_spec (0.2.1)
     bcrypt (3.1.20)
     benchmark (0.4.0)
@@ -346,7 +346,7 @@ GEM
       json-ld (~> 3.3)
       rdf (~> 3.3)
     jsonapi-renderer (0.2.2)
-    jwt (2.10.1)
+    jwt (2.10.2)
       base64
     kaminari (1.2.2)
       activesupport (>= 4.1.0)
@@ -870,7 +870,7 @@ DEPENDENCIES
   iso-639
   json-ld
   json-ld-preloaded (~> 3.1)
-  jwt (~> 2.8, >= 2.8.1)
+  jwt (~> 2.10)
   kaminari (~> 1.2)
   karafka (>= 2.4.0)
   kt-paperclip (~> 7.0)
