@@ -117,7 +117,7 @@ end
 gem 'faker', '~> 2.19'
 group :test do
   gem 'capybara', '~> 3.36'
-  gem 'climate_control', '~> 0.2'
+  gem 'climate_control', '~> 1.2'
 
   gem 'microformats', '~> 4.2'
   gem 'rails-controller-testing', '~> 1.0'
