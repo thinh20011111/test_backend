@@ -453,7 +453,7 @@ GEM
       net-protocol
     net-ssh (7.3.0)
     nio4r (2.7.4)
-    nokogiri (1.18.3-x86_64-linux-gnu)
+    nokogiri (1.18.9-x86_64-linux-gnu)
       racc (~> 1.4)
     nsa (0.3.0)
       activesupport (>= 4.2, < 7.2)
@@ -886,7 +886,7 @@ DEPENDENCIES
   mime-types (~> 3.4.1)
   mini_magick
   net-ldap (~> 0.17)
-  nokogiri (~> 1.12)
+  nokogiri (~> 1.18)
   nsa (~> 0.2)
   oj (~> 3.13)
   omniauth (~> 1.9)
