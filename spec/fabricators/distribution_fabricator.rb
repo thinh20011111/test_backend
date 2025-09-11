@@ -1,0 +1,2 @@
+Fabricator(:distribution) do
+end

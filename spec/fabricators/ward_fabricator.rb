@@ -1,0 +1,2 @@
+Fabricator(:ward) do
+end

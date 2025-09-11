@@ -1,0 +1,2 @@
+Fabricator(:voucher) do
+end

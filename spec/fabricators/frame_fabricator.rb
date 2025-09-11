@@ -1,0 +1,2 @@
+Fabricator(:frame) do
+end

@@ -1,0 +1,70 @@
+---
+vi:
+  activerecord:
+    attributes:
+      comment:
+        text: Nội dung
+      poll:
+        expires_at: Hạn chót
+        options: Lựa chọn
+      user:
+        agreement: Đồng ý quy tắc
+        email: Địa chỉ email
+        locale: Quốc gia
+        password: Mật khẩu
+        phone_number: Số điện thoại
+      user/account:
+        username: Tên đăng nhập
+        display_name: Họ và tên
+      user/invite_request:
+        text: Lý do
+      course_rating:
+        account_id: Bạn
+      account_general_information:
+        phone_number: Số điện thoại
+      account_resume:
+        title: Tên CV
+      page:
+        title: "tiêu đề"
+        description: "mô tả"
+        email: "email"
+        phone_number: "số điện thoại"
+        whatsapp_number: "Số WhatsApp"
+        website: "trang web"
+        policy_link: "liên kết chính sách"
+        impressum: "ấn phẩm"
+        products: "sản phẩm"
+        addition_information: "thông tin bổ sung"
+        is_published: "đã xuất bản"
+        hours_type: "loại giờ"
+        temporary_hours_status: "trạng thái giờ tạm thời"
+    errors:
+      messages:
+        record_invalid: '%{errors}'
+      models:
+        account:
+          attributes:
+            username:
+              invalid: chỉ chấp nhận ký tự, số và dấu gạch dưới
+              reserved: bị cấm sử dụng
+              taken: đã tồn tại
+        status:
+          attributes:
+            reblog:
+              taken: của bài viết đã tồn tại
+        user:
+          attributes:
+            email:
+              blocked: sử dụng dịch vụ email bị cấm
+              unreachable: không tồn tại
+              taken: đã tồn tại
+            phone_number:
+              taken: đã tồn tại
+        course_rating:
+          attributes:
+            account_id:
+              taken: đã có đánh giá khoá học này
+        account_resume:
+          attributes:
+            title:
+              taken: đã tồn tại vui lòng nhập lại

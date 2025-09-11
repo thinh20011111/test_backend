@@ -1,0 +1,2 @@
+Fabricator(:recruit) do
+end

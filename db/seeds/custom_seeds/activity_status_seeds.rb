@@ -1,0 +1,1 @@
+StatusActivity.where("url LIKE '%https://trial103.easyedu.vn/sites/default/files/styles/large/public/easyschool/upload/2022/04%'").update_all("url = REPLACE(url, 'https://trial103.easyedu.vn/sites/default/files/styles/large/public/easyschool/upload/2022/04', 'https://s3.hn-1.cloud.cmctelecom.vn/sn-web/status_activities')")

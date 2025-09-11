@@ -1,0 +1,2 @@
+Fabricator(:playlist) do
+end

@@ -1,0 +1,2 @@
+Fabricator(:district) do
+end

@@ -1,0 +1,1 @@
+Mobile::PushAppNotificationWorker.new.perform(136022,52995564)

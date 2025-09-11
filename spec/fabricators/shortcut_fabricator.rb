@@ -1,0 +1,2 @@
+Fabricator(:shortcut) do
+end

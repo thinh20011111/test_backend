@@ -1,0 +1,112 @@
+default: &default
+  adapter: postgresql
+  pool: <%= ENV["DB_POOL"] || ENV['MAX_THREADS'] || 5 %>
+  timeout: 5000
+  encoding: unicode
+  sslmode: <%= ENV['DB_SSLMODE'] || "prefer" %>
+
+development:
+  <<: *default
+  database: <%= ENV['DB_NAME'] || 'mastodon_development' %>
+  adapter: postgis
+  username: <%= ENV['DB_USER'] %>
+  password: <%= ENV['DB_PASS'] %>
+  host: <%= ENV['DB_HOST'] %>
+  port: <%= ENV['DB_PORT'] %>
+
+# Warning: The database defined as "test" will be erased and
+# re-generated from your development database when you run "rake".
+# Do not set this db to the same as development or production.
+test:
+  <<: *default
+  database: <%= ENV['DB_NAME'] || 'mastodon' %>_test<%= ENV['TEST_ENV_NUMBER'] %>
+  username: <%= ENV['DB_USER'] %>
+  password: <%= ENV['DB_PASS'] %>
+  host: <%= ENV['DB_HOST'] %>
+  port: <%= ENV['DB_PORT'] %>
+
+# production:
+  # <<: *default
+  # adapter: makara_postgis
+  # prepared_statements: false
+  # pool: <%= ENV["DB_POOL"] || ENV['MAX_THREADS'] || 5 %>
+  # makara:
+  #   id: postgres
+  #   sticky: true
+  #   connections:
+  #     - role: master
+  #       blacklist_duration: 0
+  #       database: <%= ENV['DB_NAME'] || 'mastodon_production' %>
+  #       username: <%= ENV['DB_USER'] || 'mastodon' %>
+  #       password: <%= ENV['DB_PASS'] || '' %>
+  #       host: <%= ENV['DB_HOST'] || 'localhost' %>
+  #       port: <%= ENV['DB_PORT'] || 5432 %>
+  #     - role: slave
+  #       blacklist_duration: 5
+  #       database: <%= ENV['DB_NAME'] || 'mastodon_production' %>
+  #       username: <%= ENV['DB_USER'] || 'mastodon' %>
+  #       password: <%= ENV['DB_PASS'] || '' %>
+  #       host: <%= ENV['DB_HOST_SLAVE1'] || 'localhost' %>
+  #       port: <%= ENV['DB_PORT'] || 5432 %>
+  #     - role: slave
+  #       blacklist_duration: 5
+  #       database: <%= ENV['DB_NAME'] || 'mastodon_production' %>
+  #       username: <%= ENV['DB_USER'] || 'mastodon' %>
+  #       password: <%= ENV['DB_PASS'] || '' %>
+  #       host: <%= ENV['DB_HOST_SLAVE2'] || 'localhost' %>
+  #       port: <%= ENV['DB_PORT'] || 5432 %>
+  #     - role: slave
+  #       blacklist_duration: 5
+  #       database: <%= ENV['DB_NAME'] || 'mastodon_production' %>
+  #       username: <%= ENV['DB_USER'] || 'mastodon' %>
+  #       password: <%= ENV['DB_PASS'] || '' %>
+  #       host: <%= ENV['DB_HOST_SLAVE3'] || 'localhost' %>
+  #       port: <%= ENV['DB_PORT'] || 5432 %>
+
+production:
+  primary:
+    <<: *default
+    adapter: <%= ENV['DB_ADAPTER'] || 'postgresql' %>  # Đổi thành postgis nếu bạn đang sử dụng PostGIS, không cần makara_postgis
+    prepared_statements: false
+    pool: <%= ENV["DB_POOL"] || ENV['MAX_THREADS'] || 5 %>
+    database: <%= ENV['DB_NAME'] || 'mastodon_production' %>
+    username: <%= ENV['DB_USER'] || 'mastodon' %>
+    password: <%= ENV['DB_PASS'] || '' %>
+    host: <%= ENV['DB_HOST'] || 'localhost' %>
+    port: <%= ENV['DB_PORT'] || 5432 %>
+
+  primary_replica1:
+    <<: *default
+    adapter: <%= ENV['DB_ADAPTER'] || 'postgresql' %>
+    prepared_statements: false
+    pool: <%= ENV["DB_POOL"] || ENV['MAX_THREADS'] || 5 %>
+    database: <%= ENV['DB_NAME'] || 'mastodon_production' %>
+    username: <%= ENV['DB_USER'] || 'mastodon' %>
+    password: <%= ENV['DB_PASS'] || '' %>
+    host: <%= ENV['DB_HOST_SLAVE1'] || 'localhost' %>
+    port: <%= ENV['DB_PORT'] || 5432 %>
+    replica: true
+
+  primary_replica2:
+    <<: *default
+    adapter: <%= ENV['DB_ADAPTER'] || 'postgresql' %>
+    prepared_statements: false
+    pool: <%= ENV["DB_POOL"] || ENV['MAX_THREADS'] || 5 %>
+    database: <%= ENV['DB_NAME'] || 'mastodon_production' %>
+    username: <%= ENV['DB_USER'] || 'mastodon' %>
+    password: <%= ENV['DB_PASS'] || '' %>
+    host: <%= ENV['DB_HOST_SLAVE2'] || 'localhost' %>
+    port: <%= ENV['DB_PORT'] || 5432 %>
+    replica: true
+
+  # primary_replica3:
+  #   <<: *default
+  #   adapter: postgis
+  #   prepared_statements: false
+  #   pool: <%= ENV["DB_POOL"] || ENV['MAX_THREADS'] || 5 %>
+  #   database: <%= ENV['DB_NAME'] || 'mastodon_production' %>
+  #   username: <%= ENV['DB_USER'] || 'mastodon' %>
+  #   password: <%= ENV['DB_PASS'] || '' %>
+  #   host: <%= ENV['DB_HOST_SLAVE3'] || 'localhost' %>
+  #   port: <%= ENV['DB_PORT'] || 5432 %>
+  #   replica: true

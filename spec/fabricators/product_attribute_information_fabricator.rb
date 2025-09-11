@@ -1,0 +1,2 @@
+Fabricator(:product_attribute_information) do
+end

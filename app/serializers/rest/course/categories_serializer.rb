@@ -1,0 +1,8 @@
+# frozen_string_literal: true
+
+class REST::Course::CategoriesSerializer < ActiveModel::Serializer
+  attributes :id, :text
+  def id
+    object.id.to_s
+  end
+end

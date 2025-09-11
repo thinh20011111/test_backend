@@ -1,0 +1,11 @@
+<%= raw t('application_mailer.salutation', name: display_name(@me)) %>
+
+<%= raw(
+  if @report.account.local?
+    t('admin_mailer.new_report.body', target: @report.target_account&.acct, reporter: @report.account&.acct)
+  else
+    t('admin_mailer.new_report.body_remote', target: @report.target_account&.acct, domain: @report.account&.domain)
+  end
+) %>
+
+<%= raw t('application_mailer.view') %> <%= admin_report_url(@report) %>

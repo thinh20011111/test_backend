@@ -1,0 +1,2 @@
+Fabricator(:music) do
+end

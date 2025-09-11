@@ -1,0 +1,2 @@
+Fabricator(:faq) do
+end

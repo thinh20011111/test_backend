@@ -1,0 +1,2 @@
+Fabricator(:songlist) do
+end

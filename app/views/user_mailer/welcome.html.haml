@@ -1,0 +1,42 @@
+%table.email-table{ cellspacing: 0, cellpadding: 0 }
+  %tbody
+    %tr
+      %td.email-body{ style: "background-color: #fff;"}
+        .email-container{ style: "max-width: 796px"}
+          %table.content-section{ cellspacing: 0, cellpadding: 0 }
+            %tbody
+              %tr
+                %td.content-cell{ style: "background-color: #fff;"}
+                  %table.column{ cellspacing: 0, cellpadding: 0 }
+                    %tbody
+                      %tr
+                        %td.column-cell.text-center.padded
+                          %p{ style: "font-size: 20px; font-weight: 700; line-height: 24px; color: #000000;" }= t 'user_mailer.welcome.title', name: @resource.account.display_name
+
+%table.email-table{ cellspacing: 0, cellpadding: 0 }
+  %tbody
+    %tr
+      %td.email-body{ style: "background-color: #fff;"}
+        .email-container{ style: "max-width: 796px"}
+          %table.content-section{ cellspacing: 0, cellpadding: 0 }
+            %tbody
+              %tr
+                %td.content-cell{ style: "background-color: #fff;"}
+                  %p{ style: "text-align: left; color: #000000;" }= t('user_mailer.welcome.description_1').html_safe
+              %tr
+                %td.content-cell{ style: "background-color: #fff;"}
+                  %p{ style: "text-align: left; color: #000000;" }= t('user_mailer.welcome.description_2').html_safe
+              %tr
+                %td.content-cell{ style: "background-color: #fff;"}
+                  %p{ style: "text-align: left; color: #000000;" }= t('user_mailer.welcome.description_3').html_safe
+              %tr
+                %td{ style: "background-color: #fff;"}
+                  = image_tag 'https://s3.hn-1.cloud.cmctelecom.vn/sn-web/images/email/welcome.png', alt: '', style: 'max-width: 764px; padding-left: 16px;'
+              %tr
+                %td.column-cell.padded{ style: "background-color: #fff;"}
+                  %table.button.button-small{ align: 'right', cellspacing: 0, cellpadding: 0 }
+                    %tbody
+                      %tr
+                        %td.button-primary{ style: "background-color: #E5E6EB; margin-right: 16px;"}
+                          = link_to site_web_hostname do
+                            %span{ style: "color: #000;"}= t('settings.welcome')

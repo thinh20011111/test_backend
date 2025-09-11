@@ -1,0 +1,61 @@
+# frozen_string_literal: true
+
+class ActivityPub::DistributePollUpdateWorker
+  include Sidekiq::Worker
+  include Sidekiq::Status::Worker
+  include Payloadable
+
+  sidekiq_options queue: 'push', lock: :until_executed, retry: 0
+
+  def perform(poll_id, creater_id)
+    @poll = Poll.find(poll_id)
+    @status  = Status.find(@poll.status.id)
+    @account = @status.account
+
+    if @account.id != creater_id && @status.group_id.present? && GroupAccount.where(account_id: creater_id, group_id: @status.group_id).exists?
+      # LocalNotificationWorker.perform_async(@account.id, @poll.id, @poll.class.name, :poll, creater_id)
+      LocalNotificationProducer.call({ receiver_account_id: @account.id, activity_id: @poll.id, activity_class_name: @poll.class.name, type: :poll, from_account_id: creater_id })
+    end
+
+    return unless @status.preloadable_poll
+
+    ActivityPub::DeliveryWorker.push_bulk(inboxes) do |inbox_url|
+      [payload, @account.id, inbox_url]
+    end
+
+    relay! if relayable?
+  rescue ActiveRecord::RecordNotFound
+    true
+  end
+
+  private
+
+  def relayable?
+    @status.public_visibility?
+  end
+
+  def inboxes
+    return @inboxes if defined?(@inboxes)
+
+    @inboxes = [@status.mentions, @status.reblogs, @status.preloadable_poll.votes].flat_map do |relation|
+      relation.includes(:account).map do |record|
+        record.account.preferred_inbox_url if !record.account.local? && record.account.activitypub?
+      end
+    end
+
+    @inboxes.concat(@account.followers.inboxes) unless @status.direct_visibility?
+    @inboxes.uniq!
+    @inboxes.compact!
+    @inboxes
+  end
+
+  def payload
+    @payload ||= Oj.dump(serialize_payload(@status, ActivityPub::UpdatePollSerializer, signer: @account))
+  end
+
+  def relay!
+    ActivityPub::DeliveryWorker.push_bulk(Relay.enabled.pluck(:inbox_url)) do |inbox_url|
+      [payload, @account.id, inbox_url]
+    end
+  end
+end

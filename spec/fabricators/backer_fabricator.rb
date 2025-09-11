@@ -1,0 +1,2 @@
+Fabricator(:backer) do
+end

@@ -1,0 +1,2 @@
+Fabricator(:bank) do
+end

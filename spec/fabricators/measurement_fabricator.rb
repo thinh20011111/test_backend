@@ -1,0 +1,2 @@
+Fabricator(:measurement) do
+end

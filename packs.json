@@ -1,0 +1,3780 @@
+{
+    "data": {
+        "plStickerPacks": [
+            {
+                "id": "pusheen_happy",
+                "title": "Pusheen Happy Pack",
+                "description": "Celebrate with these adorable Pusheen stickers!",
+                "thumbnails": [
+                    {
+                        "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/pusheen_happy/April Fools Day Dog Sticker by Pusheen.gif"
+                    }
+                ],
+                "stickers": [
+                    {
+                        "id": "sticker_pusheen_april_fools_dog_001",
+                        "title": "April Fools Day Dog",
+                        "thumbnails": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/pusheen_happy/April Fools Day Dog Sticker by Pusheen.gif",
+                                "spec": "thumbnail_low"
+                            }
+                        ],
+                        "images": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/pusheen_happy/April Fools Day Dog Sticker by Pusheen.gif",
+                                "spec": "original_high"
+                            }
+                        ],
+                        "tags": [
+                            "pusheen",
+                            "dog",
+                            "april fools"
+                        ],
+                        "format": "gif"
+                    },
+                    {
+                        "id": "sticker_pusheen_cat_adopt_002",
+                        "title": "Cat Adopt",
+                        "thumbnails": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/pusheen_happy/Cat Adopt Sticker by Pusheen.gif",
+                                "spec": "thumbnail_low"
+                            }
+                        ],
+                        "images": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/pusheen_happy/Cat Adopt Sticker by Pusheen.gif",
+                                "spec": "original_high"
+                            }
+                        ],
+                        "tags": [
+                            "pusheen",
+                            "cat",
+                            "adopt"
+                        ],
+                        "format": "gif"
+                    },
+                    {
+                        "id": "sticker_pusheen_cat_love_003",
+                        "title": "Cat Love",
+                        "thumbnails": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/pusheen_happy/Cat Love Sticker by Pusheen.gif",
+                                "spec": "thumbnail_low"
+                            }
+                        ],
+                        "images": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/pusheen_happy/Cat Love Sticker by Pusheen.gif",
+                                "spec": "original_high"
+                            }
+                        ],
+                        "tags": [
+                            "pusheen",
+                            "cat",
+                            "love"
+                        ],
+                        "format": "gif"
+                    },
+                    {
+                        "id": "sticker_pusheen_cat_people_love_004",
+                        "title": "Cat People Love",
+                        "thumbnails": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/pusheen_happy/Cat People Love Sticker by Pusheen.gif",
+                                "spec": "thumbnail_low"
+                            }
+                        ],
+                        "images": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/pusheen_happy/Cat People Love Sticker by Pusheen.gif",
+                                "spec": "original_high"
+                            }
+                        ],
+                        "tags": [
+                            "pusheen",
+                            "cat",
+                            "people love"
+                        ],
+                        "format": "gif"
+                    },
+                    {
+                        "id": "sticker_pusheen_cat_005",
+                        "title": "Cat",
+                        "thumbnails": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/pusheen_happy/Cat Sticker by Pusheen.gif",
+                                "spec": "thumbnail_low"
+                            }
+                        ],
+                        "images": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/pusheen_happy/Cat Sticker by Pusheen.gif",
+                                "spec": "original_high"
+                            }
+                        ],
+                        "tags": [
+                            "pusheen",
+                            "cat"
+                        ],
+                        "format": "gif"
+                    },
+                    {
+                        "id": "sticker_pusheen_cat_toy_006",
+                        "title": "Cat Toy",
+                        "thumbnails": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/pusheen_happy/Cat Toy Sticker by Pusheen.gif",
+                                "spec": "thumbnail_low"
+                            }
+                        ],
+                        "images": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/pusheen_happy/Cat Toy Sticker by Pusheen.gif",
+                                "spec": "original_high"
+                            }
+                        ],
+                        "tags": [
+                            "pusheen",
+                            "cat",
+                            "toy"
+                        ],
+                        "format": "gif"
+                    },
+                    {
+                        "id": "sticker_pusheen_cats_kitty_007",
+                        "title": "Cats Kitty",
+                        "thumbnails": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/pusheen_happy/Cats Kitty Sticker by Pusheen.gif",
+                                "spec": "thumbnail_low"
+                            }
+                        ],
+                        "images": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/pusheen_happy/Cats Kitty Sticker by Pusheen.gif",
+                                "spec": "original_high"
+                            }
+                        ],
+                        "tags": [
+                            "pusheen",
+                            "cat",
+                            "kitty"
+                        ],
+                        "format": "gif"
+                    },
+                    {
+                        "id": "sticker_pusheen_hanging_out_008",
+                        "title": "Hanging Out",
+                        "thumbnails": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/pusheen_happy/Hanging Out Sticker by Pusheen.gif",
+                                "spec": "thumbnail_low"
+                            }
+                        ],
+                        "images": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/pusheen_happy/Hanging Out Sticker by Pusheen.gif",
+                                "spec": "original_high"
+                            }
+                        ],
+                        "tags": [
+                            "pusheen",
+                            "hanging out"
+                        ],
+                        "format": "gif"
+                    },
+                    {
+                        "id": "sticker_pusheen_happy_dance_009",
+                        "title": "Happy Dance",
+                        "thumbnails": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/pusheen_happy/Happy Dance Sticker by Pusheen.gif",
+                                "spec": "thumbnail_low"
+                            }
+                        ],
+                        "images": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/pusheen_happy/Happy Dance Sticker by Pusheen.gif",
+                                "spec": "original_high"
+                            }
+                        ],
+                        "tags": [
+                            "pusheen",
+                            "happy",
+                            "dance"
+                        ],
+                        "format": "gif"
+                    },
+                    {
+                        "id": "sticker_pusheen_happy_magic_cat_010",
+                        "title": "Happy Magic Cat",
+                        "thumbnails": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/pusheen_happy/Happy Magic Cat Sticker by Pusheen.gif",
+                                "spec": "thumbnail_low"
+                            }
+                        ],
+                        "images": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/pusheen_happy/Happy Magic Cat Sticker by Pusheen.gif",
+                                "spec": "original_high"
+                            }
+                        ],
+                        "tags": [
+                            "pusheen",
+                            "cat",
+                            "magic"
+                        ],
+                        "format": "gif"
+                    },
+                    {
+                        "id": "sticker_pusheen_happy_tea_time_011",
+                        "title": "Happy Tea Time",
+                        "thumbnails": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/pusheen_happy/Happy Tea Time Sticker by Pusheen.gif",
+                                "spec": "thumbnail_low"
+                            }
+                        ],
+                        "images": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/pusheen_happy/Happy Tea Time Sticker by Pusheen.gif",
+                                "spec": "original_high"
+                            }
+                        ],
+                        "tags": [
+                            "pusheen",
+                            "tea",
+                            "happy"
+                        ],
+                        "format": "gif"
+                    },
+                    {
+                        "id": "sticker_pusheen_magical_girl_cat_012",
+                        "title": "Magical Girl Cat",
+                        "thumbnails": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/pusheen_happy/Magical Girl Cat Sticker by Pusheen.gif",
+                                "spec": "thumbnail_low"
+                            }
+                        ],
+                        "images": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/pusheen_happy/Magical Girl Cat Sticker by Pusheen.gif",
+                                "spec": "original_high"
+                            }
+                        ],
+                        "tags": [
+                            "pusheen",
+                            "cat",
+                            "magical"
+                        ],
+                        "format": "gif"
+                    },
+                    {
+                        "id": "sticker_pusheen_rainy_day_cat_013",
+                        "title": "Rainy Day Cat",
+                        "thumbnails": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/pusheen_happy/Rainy Day Cat Sticker by Pusheen.gif",
+                                "spec": "thumbnail_low"
+                            }
+                        ],
+                        "images": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/pusheen_happy/Rainy Day Cat Sticker by Pusheen.gif",
+                                "spec": "original_high"
+                            }
+                        ],
+                        "tags": [
+                            "pusheen",
+                            "cat",
+                            "rainy"
+                        ],
+                        "format": "gif"
+                    },
+                    {
+                        "id": "sticker_pusheen_sleepy_good_night_014",
+                        "title": "Sleepy Good Night",
+                        "thumbnails": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/pusheen_happy/Sleepy Good Night Sticker by Pusheen.gif",
+                                "spec": "thumbnail_low"
+                            }
+                        ],
+                        "images": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/pusheen_happy/Sleepy Good Night Sticker by Pusheen.gif",
+                                "spec": "original_high"
+                            }
+                        ],
+                        "tags": [
+                            "pusheen",
+                            "sleepy",
+                            "good night"
+                        ],
+                        "format": "gif"
+                    },
+                    {
+                        "id": "sticker_pusheen_sleepy_work_from_home_015",
+                        "title": "Sleepy Work From Home",
+                        "thumbnails": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/pusheen_happy/Sleepy Work From Home Sticker by Pusheen.gif",
+                                "spec": "thumbnail_low"
+                            }
+                        ],
+                        "images": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/pusheen_happy/Sleepy Work From Home Sticker by Pusheen.gif",
+                                "spec": "original_high"
+                            }
+                        ],
+                        "tags": [
+                            "pusheen",
+                            "sleepy",
+                            "work from home"
+                        ],
+                        "format": "gif"
+                    },
+                    {
+                        "id": "sticker_pusheen_sparkle_pastel_016",
+                        "title": "Sparkle Pastel",
+                        "thumbnails": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/pusheen_happy/Sparkle Pastel Sticker by Pusheen.gif",
+                                "spec": "thumbnail_low"
+                            }
+                        ],
+                        "images": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/pusheen_happy/Sparkle Pastel Sticker by Pusheen.gif",
+                                "spec": "original_high"
+                            }
+                        ],
+                        "tags": [
+                            "pusheen",
+                            "sparkle",
+                            "pastel"
+                        ],
+                        "format": "gif"
+                    },
+                    {
+                        "id": "sticker_pusheen_sparkle_unicorn_017",
+                        "title": "Sparkle Unicorn",
+                        "thumbnails": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/pusheen_happy/Sparkle Unicorn Sticker by Pusheen.gif",
+                                "spec": "thumbnail_low"
+                            }
+                        ],
+                        "images": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/pusheen_happy/Sparkle Unicorn Sticker by Pusheen.gif",
+                                "spec": "original_high"
+                            }
+                        ],
+                        "tags": [
+                            "pusheen",
+                            "unicorn",
+                            "sparkle"
+                        ],
+                        "format": "gif"
+                    },
+                    {
+                        "id": "sticker_pusheen_default_018",
+                        "title": "Sticker",
+                        "thumbnails": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/pusheen_happy/Sticker by Pusheen.gif",
+                                "spec": "thumbnail_low"
+                            }
+                        ],
+                        "images": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/pusheen_happy/Sticker by Pusheen.gif",
+                                "spec": "original_high"
+                            }
+                        ],
+                        "tags": [
+                            "pusheen",
+                            "default"
+                        ],
+                        "format": "gif"
+                    },
+                    {
+                        "id": "sticker_pusheen_sweater_weather_dance_019",
+                        "title": "Sweater Weather Dance",
+                        "thumbnails": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/pusheen_happy/Sweater Weather Dance Sticker by Pusheen.gif",
+                                "spec": "thumbnail_low"
+                            }
+                        ],
+                        "images": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/pusheen_happy/Sweater Weather Dance Sticker by Pusheen.gif",
+                                "spec": "original_high"
+                            }
+                        ],
+                        "tags": [
+                            "pusheen",
+                            "sweater",
+                            "dance"
+                        ],
+                        "format": "gif"
+                    },
+                    {
+                        "id": "sticker_pusheen_wink_unicorn_020",
+                        "title": "Wink Unicorn",
+                        "thumbnails": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/pusheen_happy/Wink Unicorn Sticker by Pusheen.gif",
+                                "spec": "thumbnail_low"
+                            }
+                        ],
+                        "images": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/pusheen_happy/Wink Unicorn Sticker by Pusheen.gif",
+                                "spec": "original_high"
+                            }
+                        ],
+                        "tags": [
+                            "pusheen",
+                            "unicorn",
+                            "wink"
+                        ],
+                        "format": "gif"
+                    }
+                ]
+            },
+            {
+                "id": "pusheen_food",
+                "title": "Pusheen Food Pack",
+                "description": "Enjoy these delightful Pusheen food stickers!",
+                "thumbnails": [
+                    {
+                        "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/pusheen_food/Cat Illustration Sticker by Pusheen (1).gif"
+                    }
+                ],
+                "stickers": [
+                    {
+                        "id": "sticker_pusheen_food_cat_illustration_001",
+                        "title": "Cat Illustration (1)",
+                        "thumbnails": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/pusheen_food/Cat Illustration Sticker by Pusheen (1).gif",
+                                "spec": "thumbnail_low"
+                            }
+                        ],
+                        "images": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/pusheen_food/Cat Illustration Sticker by Pusheen (1).gif",
+                                "spec": "original_high"
+                            }
+                        ],
+                        "tags": [
+                            "pusheen",
+                            "cat",
+                            "illustration"
+                        ],
+                        "format": "gif"
+                    },
+                    {
+                        "id": "sticker_pusheen_food_cat_illustration_002",
+                        "title": "Cat Illustration (2)",
+                        "thumbnails": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/pusheen_food/Cat Illustration Sticker by Pusheen (2).gif",
+                                "spec": "thumbnail_low"
+                            }
+                        ],
+                        "images": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/pusheen_food/Cat Illustration Sticker by Pusheen (2).gif",
+                                "spec": "original_high"
+                            }
+                        ],
+                        "tags": [
+                            "pusheen",
+                            "cat",
+                            "illustration"
+                        ],
+                        "format": "gif"
+                    },
+                    {
+                        "id": "sticker_pusheen_food_cat_illustration_003",
+                        "title": "Cat Illustration (3)",
+                        "thumbnails": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/pusheen_food/Cat Illustration Sticker by Pusheen (3).gif",
+                                "spec": "thumbnail_low"
+                            }
+                        ],
+                        "images": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/pusheen_food/Cat Illustration Sticker by Pusheen (3).gif",
+                                "spec": "original_high"
+                            }
+                        ],
+                        "tags": [
+                            "pusheen",
+                            "cat",
+                            "illustration"
+                        ],
+                        "format": "gif"
+                    },
+                    {
+                        "id": "sticker_pusheen_food_cat_illustration_004",
+                        "title": "Cat Illustration (4)",
+                        "thumbnails": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/pusheen_food/Cat Illustration Sticker by Pusheen (4).gif",
+                                "spec": "thumbnail_low"
+                            }
+                        ],
+                        "images": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/pusheen_food/Cat Illustration Sticker by Pusheen (4).gif",
+                                "spec": "original_high"
+                            }
+                        ],
+                        "tags": [
+                            "pusheen",
+                            "cat",
+                            "illustration"
+                        ],
+                        "format": "gif"
+                    },
+                    {
+                        "id": "sticker_pusheen_food_cat_illustration_005",
+                        "title": "Cat Illustration",
+                        "thumbnails": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/pusheen_food/Cat Illustration Sticker by Pusheen.gif",
+                                "spec": "thumbnail_low"
+                            }
+                        ],
+                        "images": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/pusheen_food/Cat Illustration Sticker by Pusheen.gif",
+                                "spec": "original_high"
+                            }
+                        ],
+                        "tags": [
+                            "pusheen",
+                            "cat",
+                            "illustration"
+                        ],
+                        "format": "gif"
+                    },
+                    {
+                        "id": "sticker_pusheen_food_cinnamon_roll_valentine_006",
+                        "title": "Cinnamon Roll Valentine",
+                        "thumbnails": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/pusheen_food/Cinnamon Roll Valentine Sticker by Pusheen.gif",
+                                "spec": "thumbnail_low"
+                            }
+                        ],
+                        "images": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/pusheen_food/Cinnamon Roll Valentine Sticker by Pusheen.gif",
+                                "spec": "original_high"
+                            }
+                        ],
+                        "tags": [
+                            "pusheen",
+                            "cinnamon",
+                            "valentine"
+                        ],
+                        "format": "gif"
+                    },
+                    {
+                        "id": "sticker_pusheen_food_dessert_pun_007",
+                        "title": "Dessert Pun",
+                        "thumbnails": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/pusheen_food/Dessert Pun Sticker by Pusheen.gif",
+                                "spec": "thumbnail_low"
+                            }
+                        ],
+                        "images": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/pusheen_food/Dessert Pun Sticker by Pusheen.gif",
+                                "spec": "original_high"
+                            }
+                        ],
+                        "tags": [
+                            "pusheen",
+                            "dessert",
+                            "pun"
+                        ],
+                        "format": "gif"
+                    },
+                    {
+                        "id": "sticker_pusheen_food_fast_food_cat_008",
+                        "title": "Fast Food Cat",
+                        "thumbnails": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/pusheen_food/Fast Food Cat Sticker by Pusheen.gif",
+                                "spec": "thumbnail_low"
+                            }
+                        ],
+                        "images": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/pusheen_food/Fast Food Cat Sticker by Pusheen.gif",
+                                "spec": "original_high"
+                            }
+                        ],
+                        "tags": [
+                            "pusheen",
+                            "cat",
+                            "fast food"
+                        ],
+                        "format": "gif"
+                    },
+                    {
+                        "id": "sticker_pusheen_food_happy_bean_dip_009",
+                        "title": "Happy Bean Dip",
+                        "thumbnails": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/pusheen_food/Happy Bean Dip Sticker by Pusheen.gif",
+                                "spec": "thumbnail_low"
+                            }
+                        ],
+                        "images": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/pusheen_food/Happy Bean Dip Sticker by Pusheen.gif",
+                                "spec": "original_high"
+                            }
+                        ],
+                        "tags": [
+                            "pusheen",
+                            "bean dip",
+                            "happy"
+                        ],
+                        "format": "gif"
+                    },
+                    {
+                        "id": "sticker_pusheen_food_happy_breakfast_food_010",
+                        "title": "Happy Breakfast Food",
+                        "thumbnails": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/pusheen_food/Happy Breakfast Food Sticker by Pusheen.gif",
+                                "spec": "thumbnail_low"
+                            }
+                        ],
+                        "images": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/pusheen_food/Happy Breakfast Food Sticker by Pusheen.gif",
+                                "spec": "original_high"
+                            }
+                        ],
+                        "tags": [
+                            "pusheen",
+                            "breakfast",
+                            "happy"
+                        ],
+                        "format": "gif"
+                    },
+                    {
+                        "id": "sticker_pusheen_food_happy_whipped_cream_011",
+                        "title": "Happy Whipped Cream",
+                        "thumbnails": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/pusheen_food/Happy Whipped Cream Sticker by Pusheen.gif",
+                                "spec": "thumbnail_low"
+                            }
+                        ],
+                        "images": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/pusheen_food/Happy Whipped Cream Sticker by Pusheen.gif",
+                                "spec": "original_high"
+                            }
+                        ],
+                        "tags": [
+                            "pusheen",
+                            "whipped cream",
+                            "happy"
+                        ],
+                        "format": "gif"
+                    },
+                    {
+                        "id": "sticker_pusheen_food_hungry_cat_012",
+                        "title": "Hungry Cat (1)",
+                        "thumbnails": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/pusheen_food/Hungry Cat Sticker by Pusheen (1).gif",
+                                "spec": "thumbnail_low"
+                            }
+                        ],
+                        "images": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/pusheen_food/Hungry Cat Sticker by Pusheen (1).gif",
+                                "spec": "original_high"
+                            }
+                        ],
+                        "tags": [
+                            "pusheen",
+                            "cat",
+                            "hungry"
+                        ],
+                        "format": "gif"
+                    },
+                    {
+                        "id": "sticker_pusheen_food_hungry_cat_013",
+                        "title": "Hungry Cat (2)",
+                        "thumbnails": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/pusheen_food/Hungry Cat Sticker by Pusheen (2).gif",
+                                "spec": "thumbnail_low"
+                            }
+                        ],
+                        "images": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/pusheen_food/Hungry Cat Sticker by Pusheen (2).gif",
+                                "spec": "original_high"
+                            }
+                        ],
+                        "tags": [
+                            "pusheen",
+                            "cat",
+                            "hungry"
+                        ],
+                        "format": "gif"
+                    },
+                    {
+                        "id": "sticker_pusheen_food_hungry_cat_014",
+                        "title": "Hungry Cat",
+                        "thumbnails": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/pusheen_food/Hungry Cat Sticker by Pusheen.gif",
+                                "spec": "thumbnail_low"
+                            }
+                        ],
+                        "images": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/pusheen_food/Hungry Cat Sticker by Pusheen.gif",
+                                "spec": "original_high"
+                            }
+                        ],
+                        "tags": [
+                            "pusheen",
+                            "cat",
+                            "hungry"
+                        ],
+                        "format": "gif"
+                    },
+                    {
+                        "id": "sticker_pusheen_food_hungry_good_morning_015",
+                        "title": "Hungry Good Morning",
+                        "thumbnails": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/pusheen_food/Hungry Good Morning Sticker by Pusheen.gif",
+                                "spec": "thumbnail_low"
+                            }
+                        ],
+                        "images": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/pusheen_food/Hungry Good Morning Sticker by Pusheen.gif",
+                                "spec": "original_high"
+                            }
+                        ],
+                        "tags": [
+                            "pusheen",
+                            "hungry",
+                            "good morning"
+                        ],
+                        "format": "gif"
+                    },
+                    {
+                        "id": "sticker_pusheen_food_hungry_ice_cream_016",
+                        "title": "Hungry Ice Cream (1)",
+                        "thumbnails": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/pusheen_food/Hungry Ice Cream Sticker by Pusheen (1).gif",
+                                "spec": "thumbnail_low"
+                            }
+                        ],
+                        "images": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/pusheen_food/Hungry Ice Cream Sticker by Pusheen (1).gif",
+                                "spec": "original_high"
+                            }
+                        ],
+                        "tags": [
+                            "pusheen",
+                            "ice cream",
+                            "hungry"
+                        ],
+                        "format": "gif"
+                    },
+                    {
+                        "id": "sticker_pusheen_food_hungry_ice_cream_017",
+                        "title": "Hungry Ice Cream",
+                        "thumbnails": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/pusheen_food/Hungry Ice Cream Sticker by Pusheen.gif",
+                                "spec": "thumbnail_low"
+                            }
+                        ],
+                        "images": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/pusheen_food/Hungry Ice Cream Sticker by Pusheen.gif",
+                                "spec": "original_high"
+                            }
+                        ],
+                        "tags": [
+                            "pusheen",
+                            "ice cream",
+                            "hungry"
+                        ],
+                        "format": "gif"
+                    },
+                    {
+                        "id": "sticker_pusheen_food_hungry_yum_yum_018",
+                        "title": "Hungry Yum Yum",
+                        "thumbnails": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/pusheen_food/Hungry Yum Yum Sticker by Pusheen.gif",
+                                "spec": "thumbnail_low"
+                            }
+                        ],
+                        "images": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/pusheen_food/Hungry Yum Yum Sticker by Pusheen.gif",
+                                "spec": "original_high"
+                            }
+                        ],
+                        "tags": [
+                            "pusheen",
+                            "hungry",
+                            "yum yum"
+                        ],
+                        "format": "gif"
+                    },
+                    {
+                        "id": "sticker_pusheen_food_sunny_side_up_smile_019",
+                        "title": "Sunny Side Up Smile",
+                        "thumbnails": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/pusheen_food/Sunny Side Up Smile Sticker by Pusheen.gif",
+                                "spec": "thumbnail_low"
+                            }
+                        ],
+                        "images": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/pusheen_food/Sunny Side Up Smile Sticker by Pusheen.gif",
+                                "spec": "original_high"
+                            }
+                        ],
+                        "tags": [
+                            "pusheen",
+                            "sunny side up",
+                            "smile"
+                        ],
+                        "format": "gif"
+                    },
+                    {
+                        "id": "sticker_pusheen_food_tired_couch_potato_020",
+                        "title": "Tired Couch Potato",
+                        "thumbnails": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/pusheen_food/Tired Couch Potato Sticker by Pusheen.gif",
+                                "spec": "thumbnail_low"
+                            }
+                        ],
+                        "images": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/pusheen_food/Tired Couch Potato Sticker by Pusheen.gif",
+                                "spec": "original_high"
+                            }
+                        ],
+                        "tags": [
+                            "pusheen",
+                            "tired",
+                            "couch potato"
+                        ],
+                        "format": "gif"
+                    },
+                    {
+                        "id": "sticker_pusheen_food_upside_down_cat_021",
+                        "title": "Upside Down Cat",
+                        "thumbnails": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/pusheen_food/Upside Down Cat Sticker by Pusheen.gif",
+                                "spec": "thumbnail_low"
+                            }
+                        ],
+                        "images": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/pusheen_food/Upside Down Cat Sticker by Pusheen.gif",
+                                "spec": "original_high"
+                            }
+                        ],
+                        "tags": [
+                            "pusheen",
+                            "cat",
+                            "upside down"
+                        ],
+                        "format": "gif"
+                    },
+                    {
+                        "id": "sticker_pusheen_food_whipped_cream_cat_022",
+                        "title": "Whipped Cream Cat (1)",
+                        "thumbnails": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/pusheen_food/Whipped Cream Cat Sticker by Pusheen (1).gif",
+                                "spec": "thumbnail_low"
+                            }
+                        ],
+                        "images": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/pusheen_food/Whipped Cream Cat Sticker by Pusheen (1).gif",
+                                "spec": "original_high"
+                            }
+                        ],
+                        "tags": [
+                            "pusheen",
+                            "cat",
+                            "whipped cream"
+                        ],
+                        "format": "gif"
+                    },
+                    {
+                        "id": "sticker_pusheen_food_whipped_cream_cat_023",
+                        "title": "Whipped Cream Cat",
+                        "thumbnails": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/pusheen_food/Whipped Cream Cat Sticker by Pusheen.gif",
+                                "spec": "thumbnail_low"
+                            }
+                        ],
+                        "images": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/pusheen_food/Whipped Cream Cat Sticker by Pusheen.gif",
+                                "spec": "original_high"
+                            }
+                        ],
+                        "tags": [
+                            "pusheen",
+                            "cat",
+                            "whipped cream"
+                        ],
+                        "format": "gif"
+                    },
+                    {
+                        "id": "sticker_pusheen_food_white_bread_cat_024",
+                        "title": "White Bread Cat",
+                        "thumbnails": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/pusheen_food/White Bread Cat Sticker by Pusheen.gif",
+                                "spec": "thumbnail_low"
+                            }
+                        ],
+                        "images": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/pusheen_food/White Bread Cat Sticker by Pusheen.gif",
+                                "spec": "original_high"
+                            }
+                        ],
+                        "tags": [
+                            "pusheen",
+                            "cat",
+                            "white bread"
+                        ],
+                        "format": "gif"
+                    }
+                ]
+            },
+            {
+                "id": "headspace",
+                "title": "Headspace Pack",
+                "description": "Relax and enjoy these calming Headspace stickers!",
+                "thumbnails": [
+                    {
+                        "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/headspace/Cat Relaxing Sticker by Headspace.gif"
+                    }
+                ],
+                "stickers": [
+                    {
+                        "id": "sticker_headspace_cat_relaxing_001",
+                        "title": "Cat Relaxing",
+                        "thumbnails": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/headspace/Cat Relaxing Sticker by Headspace.gif",
+                                "spec": "thumbnail_low"
+                            }
+                        ],
+                        "images": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/headspace/Cat Relaxing Sticker by Headspace.gif",
+                                "spec": "original_high"
+                            }
+                        ],
+                        "tags": [
+                            "headspace",
+                            "cat",
+                            "relaxing"
+                        ],
+                        "format": "gif"
+                    },
+                    {
+                        "id": "sticker_headspace_greetings_hello_002",
+                        "title": "Greetings Hello",
+                        "thumbnails": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/headspace/Greetings Hello Sticker by Headspace.gif",
+                                "spec": "thumbnail_low"
+                            }
+                        ],
+                        "images": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/headspace/Greetings Hello Sticker by Headspace.gif",
+                                "spec": "original_high"
+                            }
+                        ],
+                        "tags": [
+                            "headspace",
+                            "greetings",
+                            "hello"
+                        ],
+                        "format": "gif"
+                    },
+                    {
+                        "id": "sticker_headspace_happy_character_003",
+                        "title": "Happy Character (1)",
+                        "thumbnails": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/headspace/Happy Character Sticker by Headspace (1).gif",
+                                "spec": "thumbnail_low"
+                            }
+                        ],
+                        "images": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/headspace/Happy Character Sticker by Headspace (1).gif",
+                                "spec": "original_high"
+                            }
+                        ],
+                        "tags": [
+                            "headspace",
+                            "happy",
+                            "character"
+                        ],
+                        "format": "gif"
+                    },
+                    {
+                        "id": "sticker_headspace_happy_character_004",
+                        "title": "Happy Character",
+                        "thumbnails": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/headspace/Happy Character Sticker by Headspace.gif",
+                                "spec": "thumbnail_low"
+                            }
+                        ],
+                        "images": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/headspace/Happy Character Sticker by Headspace.gif",
+                                "spec": "original_high"
+                            }
+                        ],
+                        "tags": [
+                            "headspace",
+                            "happy",
+                            "character"
+                        ],
+                        "format": "gif"
+                    },
+                    {
+                        "id": "sticker_headspace_happy_cloud_005",
+                        "title": "Happy Cloud",
+                        "thumbnails": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/headspace/Happy Cloud Sticker by Headspace.gif",
+                                "spec": "thumbnail_low"
+                            }
+                        ],
+                        "images": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/headspace/Happy Cloud Sticker by Headspace.gif",
+                                "spec": "original_high"
+                            }
+                        ],
+                        "tags": [
+                            "headspace",
+                            "happy",
+                            "cloud"
+                        ],
+                        "format": "gif"
+                    },
+                    {
+                        "id": "sticker_headspace_happy_dance_006",
+                        "title": "Happy Dance",
+                        "thumbnails": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/headspace/Happy Dance Sticker by Headspace.gif",
+                                "spec": "thumbnail_low"
+                            }
+                        ],
+                        "images": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/headspace/Happy Dance Sticker by Headspace.gif",
+                                "spec": "original_high"
+                            }
+                        ],
+                        "tags": [
+                            "headspace",
+                            "happy",
+                            "dance"
+                        ],
+                        "format": "gif"
+                    },
+                    {
+                        "id": "sticker_headspace_happy_excited_007",
+                        "title": "Happy Excited",
+                        "thumbnails": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/headspace/Happy Excited Sticker by Headspace.gif",
+                                "spec": "thumbnail_low"
+                            }
+                        ],
+                        "images": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/headspace/Happy Excited Sticker by Headspace.gif",
+                                "spec": "original_high"
+                            }
+                        ],
+                        "tags": [
+                            "headspace",
+                            "happy",
+                            "excited"
+                        ],
+                        "format": "gif"
+                    },
+                    {
+                        "id": "sticker_headspace_happy_whales_008",
+                        "title": "Happy Whales",
+                        "thumbnails": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/headspace/Happy Whales Sticker by Headspace.gif",
+                                "spec": "thumbnail_low"
+                            }
+                        ],
+                        "images": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/headspace/Happy Whales Sticker by Headspace.gif",
+                                "spec": "original_high"
+                            }
+                        ],
+                        "tags": [
+                            "headspace",
+                            "happy",
+                            "whales"
+                        ],
+                        "format": "gif"
+                    },
+                    {
+                        "id": "sticker_headspace_hungry_eat_up_009",
+                        "title": "Hungry Eat Up",
+                        "thumbnails": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/headspace/Hungry Eat Up Sticker by Headspace.gif",
+                                "spec": "thumbnail_low"
+                            }
+                        ],
+                        "images": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/headspace/Hungry Eat Up Sticker by Headspace.gif",
+                                "spec": "original_high"
+                            }
+                        ],
+                        "tags": [
+                            "headspace",
+                            "hungry",
+                            "eat up"
+                        ],
+                        "format": "gif"
+                    },
+                    {
+                        "id": "sticker_headspace_confused_eyes_010",
+                        "title": "Confused Eyes",
+                        "thumbnails": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/headspace/confused eyes Sticker by Headspace.gif",
+                                "spec": "thumbnail_low"
+                            }
+                        ],
+                        "images": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/headspace/confused eyes Sticker by Headspace.gif",
+                                "spec": "original_high"
+                            }
+                        ],
+                        "tags": [
+                            "headspace",
+                            "confused",
+                            "eyes"
+                        ],
+                        "format": "gif"
+                    },
+                    {
+                        "id": "sticker_headspace_happy_good_morning_011",
+                        "title": "Happy Good Morning",
+                        "thumbnails": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/headspace/happy good morning Sticker by Headspace.gif",
+                                "spec": "thumbnail_low"
+                            }
+                        ],
+                        "images": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/headspace/happy good morning Sticker by Headspace.gif",
+                                "spec": "original_high"
+                            }
+                        ],
+                        "tags": [
+                            "headspace",
+                            "happy",
+                            "good morning"
+                        ],
+                        "format": "gif"
+                    },
+                    {
+                        "id": "sticker_headspace_meditate_012",
+                        "title": "Meditate",
+                        "thumbnails": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/headspace/meditate Sticker by Headspace.gif",
+                                "spec": "thumbnail_low"
+                            }
+                        ],
+                        "images": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/headspace/meditate Sticker by Headspace.gif",
+                                "spec": "original_high"
+                            }
+                        ],
+                        "tags": [
+                            "headspace",
+                            "meditate"
+                        ],
+                        "format": "gif"
+                    },
+                    {
+                        "id": "sticker_headspace_mind_wink_013",
+                        "title": "Mind Wink",
+                        "thumbnails": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/headspace/mind wink Sticker by Headspace.gif",
+                                "spec": "thumbnail_low"
+                            }
+                        ],
+                        "images": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/headspace/mind wink Sticker by Headspace.gif",
+                                "spec": "original_high"
+                            }
+                        ],
+                        "tags": [
+                            "headspace",
+                            "mind",
+                            "wink"
+                        ],
+                        "format": "gif"
+                    },
+                    {
+                        "id": "sticker_headspace_thumbs_up_014",
+                        "title": "Thumbs Up",
+                        "thumbnails": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/headspace/thumbs up Sticker by Headspace.gif",
+                                "spec": "thumbnail_low"
+                            }
+                        ],
+                        "images": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/headspace/thumbs up Sticker by Headspace.gif",
+                                "spec": "original_high"
+                            }
+                        ],
+                        "tags": [
+                            "headspace",
+                            "thumbs up"
+                        ],
+                        "format": "gif"
+                    }
+                ]
+            },
+            {
+                "id": "we_transfer",
+                "title": "WeTransfer Pack",
+                "description": "Express yourself with these vibrant WeTransfer stickers!",
+                "thumbnails": [
+                    {
+                        "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/we_transfer/Excited Sticker Sticker by WeTransfer.gif"
+                    }
+                ],
+                "stickers": [
+                    {
+                        "id": "sticker_we_transfer_excited_001",
+                        "title": "Excited Sticker",
+                        "thumbnails": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/we_transfer/Excited Sticker Sticker by WeTransfer.gif",
+                                "spec": "thumbnail_low"
+                            }
+                        ],
+                        "images": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/we_transfer/Excited Sticker Sticker by WeTransfer.gif",
+                                "spec": "original_high"
+                            }
+                        ],
+                        "tags": [
+                            "we_transfer",
+                            "excited"
+                        ],
+                        "format": "gif"
+                    },
+                    {
+                        "id": "sticker_we_transfer_happy_002",
+                        "title": "Happy Sticker (1)",
+                        "thumbnails": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/we_transfer/Happy Sticker Sticker by WeTransfer (1).gif",
+                                "spec": "thumbnail_low"
+                            }
+                        ],
+                        "images": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/we_transfer/Happy Sticker Sticker by WeTransfer (1).gif",
+                                "spec": "original_high"
+                            }
+                        ],
+                        "tags": [
+                            "we_transfer",
+                            "happy"
+                        ],
+                        "format": "gif"
+                    },
+                    {
+                        "id": "sticker_we_transfer_happy_003",
+                        "title": "Happy Sticker",
+                        "thumbnails": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/we_transfer/Happy Sticker Sticker by WeTransfer.gif",
+                                "spec": "thumbnail_low"
+                            }
+                        ],
+                        "images": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/we_transfer/Happy Sticker Sticker by WeTransfer.gif",
+                                "spec": "original_high"
+                            }
+                        ],
+                        "tags": [
+                            "we_transfer",
+                            "happy"
+                        ],
+                        "format": "gif"
+                    },
+                    {
+                        "id": "sticker_we_transfer_i_love_you_flirt_004",
+                        "title": "I Love You Flirt",
+                        "thumbnails": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/we_transfer/I Love You Flirt Sticker by WeTransfer.gif",
+                                "spec": "thumbnail_low"
+                            }
+                        ],
+                        "images": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/we_transfer/I Love You Flirt Sticker by WeTransfer.gif",
+                                "spec": "original_high"
+                            }
+                        ],
+                        "tags": [
+                            "we_transfer",
+                            "love",
+                            "flirt"
+                        ],
+                        "format": "gif"
+                    },
+                    {
+                        "id": "sticker_we_transfer_sad_005",
+                        "title": "Sad Sticker",
+                        "thumbnails": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/we_transfer/Sad Sticker Sticker by WeTransfer.gif",
+                                "spec": "thumbnail_low"
+                            }
+                        ],
+                        "images": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/we_transfer/Sad Sticker Sticker by WeTransfer.gif",
+                                "spec": "original_high"
+                            }
+                        ],
+                        "tags": [
+                            "we_transfer",
+                            "sad"
+                        ],
+                        "format": "gif"
+                    },
+                    {
+                        "id": "sticker_we_transfer_chill_006",
+                        "title": "Sticker Chill",
+                        "thumbnails": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/we_transfer/Sticker Chill Sticker by WeTransfer.gif",
+                                "spec": "thumbnail_low"
+                            }
+                        ],
+                        "images": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/we_transfer/Sticker Chill Sticker by WeTransfer.gif",
+                                "spec": "original_high"
+                            }
+                        ],
+                        "tags": [
+                            "we_transfer",
+                            "chill"
+                        ],
+                        "format": "gif"
+                    },
+                    {
+                        "id": "sticker_we_transfer_no_007",
+                        "title": "Sticker No",
+                        "thumbnails": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/we_transfer/Sticker No Sticker by WeTransfer.gif",
+                                "spec": "thumbnail_low"
+                            }
+                        ],
+                        "images": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/we_transfer/Sticker No Sticker by WeTransfer.gif",
+                                "spec": "original_high"
+                            }
+                        ],
+                        "tags": [
+                            "we_transfer",
+                            "no"
+                        ],
+                        "format": "gif"
+                    },
+                    {
+                        "id": "sticker_we_transfer_what_008",
+                        "title": "Sticker What",
+                        "thumbnails": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/we_transfer/Sticker What Sticker by WeTransfer.gif",
+                                "spec": "thumbnail_low"
+                            }
+                        ],
+                        "images": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/we_transfer/Sticker What Sticker by WeTransfer.gif",
+                                "spec": "original_high"
+                            }
+                        ],
+                        "tags": [
+                            "we_transfer",
+                            "what"
+                        ],
+                        "format": "gif"
+                    },
+                    {
+                        "id": "sticker_we_transfer_default_009",
+                        "title": "Sticker",
+                        "thumbnails": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/we_transfer/sticker by WeTransfer.gif",
+                                "spec": "thumbnail_low"
+                            }
+                        ],
+                        "images": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/we_transfer/sticker by WeTransfer.gif",
+                                "spec": "original_high"
+                            }
+                        ],
+                        "tags": [
+                            "we_transfer",
+                            "default"
+                        ],
+                        "format": "gif"
+                    },
+                    {
+                        "id": "sticker_we_transfer_skip_010",
+                        "title": "Sticker Skip",
+                        "thumbnails": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/we_transfer/sticker skip by WeTransfer.gif",
+                                "spec": "thumbnail_low"
+                            }
+                        ],
+                        "images": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/we_transfer/sticker skip by WeTransfer.gif",
+                                "spec": "original_high"
+                            }
+                        ],
+                        "tags": [
+                            "we_transfer",
+                            "skip"
+                        ],
+                        "format": "gif"
+                    },
+                    {
+                        "id": "sticker_we_transfer_wave_011",
+                        "title": "Wave Sticker",
+                        "thumbnails": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/we_transfer/wave sticker by WeTransfer.gif",
+                                "spec": "thumbnail_low"
+                            }
+                        ],
+                        "images": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/we_transfer/wave sticker by WeTransfer.gif",
+                                "spec": "original_high"
+                            }
+                        ],
+                        "tags": [
+                            "we_transfer",
+                            "wave"
+                        ],
+                        "format": "gif"
+                    }
+                ]
+            },
+            {
+                "id": "lili_and_marc",
+                "title": "Lili and Marc Pack",
+                "description": "Enjoy these expressive Lili and Marc stickers!",
+                "thumbnails": [
+                    {
+                        "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/lili_and_marc/Angry Couple Sticker by Jin.gif"
+                    }
+                ],
+                "stickers": [
+                    {
+                        "id": "sticker_lili_and_marc_angry_couple_001",
+                        "title": "Angry Couple",
+                        "thumbnails": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/lili_and_marc/Angry Couple Sticker by Jin.gif",
+                                "spec": "thumbnail_low"
+                            }
+                        ],
+                        "images": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/lili_and_marc/Angry Couple Sticker by Jin.gif",
+                                "spec": "original_high"
+                            }
+                        ],
+                        "tags": [
+                            "lili_and_marc",
+                            "angry",
+                            "couple"
+                        ],
+                        "format": "gif"
+                    },
+                    {
+                        "id": "sticker_lili_and_marc_angry_point_002",
+                        "title": "Angry Point",
+                        "thumbnails": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/lili_and_marc/Angry Point Sticker by Jin.gif",
+                                "spec": "thumbnail_low"
+                            }
+                        ],
+                        "images": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/lili_and_marc/Angry Point Sticker by Jin.gif",
+                                "spec": "original_high"
+                            }
+                        ],
+                        "tags": [
+                            "lili_and_marc",
+                            "angry",
+                            "point"
+                        ],
+                        "format": "gif"
+                    },
+                    {
+                        "id": "sticker_lili_and_marc_angry_turn_around_003",
+                        "title": "Angry Turn Around",
+                        "thumbnails": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/lili_and_marc/Angry Turn Around Sticker by Jin.gif",
+                                "spec": "thumbnail_low"
+                            }
+                        ],
+                        "images": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/lili_and_marc/Angry Turn Around Sticker by Jin.gif",
+                                "spec": "original_high"
+                            }
+                        ],
+                        "tags": [
+                            "lili_and_marc",
+                            "angry",
+                            "turn around"
+                        ],
+                        "format": "gif"
+                    },
+                    {
+                        "id": "sticker_lili_and_marc_couple_punch_004",
+                        "title": "Couple Punch",
+                        "thumbnails": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/lili_and_marc/Couple Punch Sticker by Jin.gif",
+                                "spec": "thumbnail_low"
+                            }
+                        ],
+                        "images": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/lili_and_marc/Couple Punch Sticker by Jin.gif",
+                                "spec": "original_high"
+                            }
+                        ],
+                        "tags": [
+                            "lili_and_marc",
+                            "couple",
+                            "punch"
+                        ],
+                        "format": "gif"
+                    },
+                    {
+                        "id": "sticker_lili_and_marc_embarrassed_finger_005",
+                        "title": "Embarrassed Finger",
+                        "thumbnails": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/lili_and_marc/Embarrassed Finger Sticker by Jin.gif",
+                                "spec": "thumbnail_low"
+                            }
+                        ],
+                        "images": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/lili_and_marc/Embarrassed Finger Sticker by Jin.gif",
+                                "spec": "original_high"
+                            }
+                        ],
+                        "tags": [
+                            "lili_and_marc",
+                            "embarrassed",
+                            "finger"
+                        ],
+                        "format": "gif"
+                    },
+                    {
+                        "id": "sticker_lili_and_marc_emoji_ok_006",
+                        "title": "Emoji Ok",
+                        "thumbnails": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/lili_and_marc/Emoji Ok Sticker by Jin.gif",
+                                "spec": "thumbnail_low"
+                            }
+                        ],
+                        "images": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/lili_and_marc/Emoji Ok Sticker by Jin.gif",
+                                "spec": "original_high"
+                            }
+                        ],
+                        "tags": [
+                            "lili_and_marc",
+                            "emoji",
+                            "ok"
+                        ],
+                        "format": "gif"
+                    },
+                    {
+                        "id": "sticker_lili_and_marc_hand_agree_007",
+                        "title": "Hand Agree",
+                        "thumbnails": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/lili_and_marc/Hand Agree Sticker by Jin.gif",
+                                "spec": "thumbnail_low"
+                            }
+                        ],
+                        "images": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/lili_and_marc/Hand Agree Sticker by Jin.gif",
+                                "spec": "original_high"
+                            }
+                        ],
+                        "tags": [
+                            "lili_and_marc",
+                            "hand",
+                            "agree"
+                        ],
+                        "format": "gif"
+                    },
+                    {
+                        "id": "sticker_lili_and_marc_happy_dance_008",
+                        "title": "Happy Dance",
+                        "thumbnails": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/lili_and_marc/Happy Dance Sticker by Jin.gif",
+                                "spec": "thumbnail_low"
+                            }
+                        ],
+                        "images": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/lili_and_marc/Happy Dance Sticker by Jin.gif",
+                                "spec": "original_high"
+                            }
+                        ],
+                        "tags": [
+                            "lili_and_marc",
+                            "happy",
+                            "dance"
+                        ],
+                        "format": "gif"
+                    },
+                    {
+                        "id": "sticker_lili_and_marc_happy_fly_009",
+                        "title": "Happy Fly",
+                        "thumbnails": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/lili_and_marc/Happy Fly Sticker by Jin.gif",
+                                "spec": "thumbnail_low"
+                            }
+                        ],
+                        "images": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/lili_and_marc/Happy Fly Sticker by Jin.gif",
+                                "spec": "original_high"
+                            }
+                        ],
+                        "tags": [
+                            "lili_and_marc",
+                            "happy",
+                            "fly"
+                        ],
+                        "format": "gif"
+                    },
+                    {
+                        "id": "sticker_lili_and_marc_happy_laugh_010",
+                        "title": "Happy Laugh",
+                        "thumbnails": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/lili_and_marc/Happy Laugh Sticker by Jin.gif",
+                                "spec": "thumbnail_low"
+                            }
+                        ],
+                        "images": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/lili_and_marc/Happy Laugh Sticker by Jin.gif",
+                                "spec": "original_high"
+                            }
+                        ],
+                        "tags": [
+                            "lili_and_marc",
+                            "happy",
+                            "laugh"
+                        ],
+                        "format": "gif"
+                    },
+                    {
+                        "id": "sticker_lili_and_marc_heart_love_011",
+                        "title": "Heart Love",
+                        "thumbnails": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/lili_and_marc/Heart Love Sticker by Jin.gif",
+                                "spec": "thumbnail_low"
+                            }
+                        ],
+                        "images": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/lili_and_marc/Heart Love Sticker by Jin.gif",
+                                "spec": "original_high"
+                            }
+                        ],
+                        "tags": [
+                            "lili_and_marc",
+                            "heart",
+                            "love"
+                        ],
+                        "format": "gif"
+                    },
+                    {
+                        "id": "sticker_lili_and_marc_jump_encourage_012",
+                        "title": "Jump Encourage",
+                        "thumbnails": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/lili_and_marc/Jump Encourage Sticker by Jin.gif",
+                                "spec": "thumbnail_low"
+                            }
+                        ],
+                        "images": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/lili_and_marc/Jump Encourage Sticker by Jin.gif",
+                                "spec": "original_high"
+                            }
+                        ],
+                        "tags": [
+                            "lili_and_marc",
+                            "jump",
+                            "encourage"
+                        ],
+                        "format": "gif"
+                    },
+                    {
+                        "id": "sticker_lili_and_marc_love_you_hearts_013",
+                        "title": "Love You Hearts",
+                        "thumbnails": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/lili_and_marc/Love You Hearts Sticker by Jin.gif",
+                                "spec": "thumbnail_low"
+                            }
+                        ],
+                        "images": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/lili_and_marc/Love You Hearts Sticker by Jin.gif",
+                                "spec": "original_high"
+                            }
+                        ],
+                        "tags": [
+                            "lili_and_marc",
+                            "love",
+                            "hearts"
+                        ],
+                        "format": "gif"
+                    },
+                    {
+                        "id": "sticker_lili_and_marc_sad_cry_014",
+                        "title": "Sad Cry",
+                        "thumbnails": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/lili_and_marc/Sad Cry Sticker by Jin.gif",
+                                "spec": "thumbnail_low"
+                            }
+                        ],
+                        "images": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/lili_and_marc/Sad Cry Sticker by Jin.gif",
+                                "spec": "original_high"
+                            }
+                        ],
+                        "tags": [
+                            "lili_and_marc",
+                            "sad",
+                            "cry"
+                        ],
+                        "format": "gif"
+                    },
+                    {
+                        "id": "sticker_lili_and_marc_sad_run_015",
+                        "title": "Sad Run",
+                        "thumbnails": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/lili_and_marc/Sad Run Sticker by Jin.gif",
+                                "spec": "thumbnail_low"
+                            }
+                        ],
+                        "images": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/lili_and_marc/Sad Run Sticker by Jin.gif",
+                                "spec": "original_high"
+                            }
+                        ],
+                        "tags": [
+                            "lili_and_marc",
+                            "sad",
+                            "run"
+                        ],
+                        "format": "gif"
+                    },
+                    {
+                        "id": "sticker_lili_and_marc_scared_fear_016",
+                        "title": "Scared Fear",
+                        "thumbnails": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/lili_and_marc/Scared Fear Sticker by Jin.gif",
+                                "spec": "thumbnail_low"
+                            }
+                        ],
+                        "images": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/lili_and_marc/Scared Fear Sticker by Jin.gif",
+                                "spec": "original_high"
+                            }
+                        ],
+                        "tags": [
+                            "lili_and_marc",
+                            "scared",
+                            "fear"
+                        ],
+                        "format": "gif"
+                    },
+                    {
+                        "id": "sticker_lili_and_marc_thank_u_017",
+                        "title": "Thank U",
+                        "thumbnails": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/lili_and_marc/Thank U Sticker by Jin.gif",
+                                "spec": "thumbnail_low"
+                            }
+                        ],
+                        "images": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/lili_and_marc/Thank U Sticker by Jin.gif",
+                                "spec": "original_high"
+                            }
+                        ],
+                        "tags": [
+                            "lili_and_marc",
+                            "thank",
+                            "u"
+                        ],
+                        "format": "gif"
+                    },
+                    {
+                        "id": "sticker_lili_and_marc_tired_scratch_018",
+                        "title": "Tired Scratch",
+                        "thumbnails": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/lili_and_marc/Tired Scratch Sticker by Jin.gif",
+                                "spec": "thumbnail_low"
+                            }
+                        ],
+                        "images": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/lili_and_marc/Tired Scratch Sticker by Jin.gif",
+                                "spec": "original_high"
+                            }
+                        ],
+                        "tags": [
+                            "lili_and_marc",
+                            "tired",
+                            "scratch"
+                        ],
+                        "format": "gif"
+                    },
+                    {
+                        "id": "sticker_lili_and_marc_wait_no_019",
+                        "title": "Wait No",
+                        "thumbnails": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/lili_and_marc/Wait No Sticker by Jin.gif",
+                                "spec": "thumbnail_low"
+                            }
+                        ],
+                        "images": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/lili_and_marc/Wait No Sticker by Jin.gif",
+                                "spec": "original_high"
+                            }
+                        ],
+                        "tags": [
+                            "lili_and_marc",
+                            "wait",
+                            "no"
+                        ],
+                        "format": "gif"
+                    },
+                    {
+                        "id": "sticker_lili_and_marc_winter_stay_warm_020",
+                        "title": "Winter Stay Warm",
+                        "thumbnails": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/lili_and_marc/Winter Stay Warm Sticker by Jin.gif",
+                                "spec": "thumbnail_low"
+                            }
+                        ],
+                        "images": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/lili_and_marc/Winter Stay Warm Sticker by Jin.gif",
+                                "spec": "original_high"
+                            }
+                        ],
+                        "tags": [
+                            "lili_and_marc",
+                            "winter",
+                            "stay warm"
+                        ],
+                        "format": "gif"
+                    }
+                ]
+            },
+            {
+                "id": "bird_jinzhan",
+                "title": "Bird Jinzhan Pack",
+                "description": "Enjoy these fun and quirky Bird Jinzhan stickers!",
+                "thumbnails": [
+                    {
+                        "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/bird_jinzhan/Angry Dot Dot Dot Sticker by Jin.gif"
+                    }
+                ],
+                "stickers": [
+                    {
+                        "id": "sticker_bird_jinzhan_angry_dot_001",
+                        "title": "Angry Dot Dot Dot",
+                        "thumbnails": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/bird_jinzhan/Angry Dot Dot Dot Sticker by Jin.gif",
+                                "spec": "thumbnail_low"
+                            }
+                        ],
+                        "images": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/bird_jinzhan/Angry Dot Dot Dot Sticker by Jin.gif",
+                                "spec": "original_high"
+                            }
+                        ],
+                        "tags": [
+                            "bird_jinzhan",
+                            "angry",
+                            "dot"
+                        ],
+                        "format": "gif"
+                    },
+                    {
+                        "id": "sticker_bird_jinzhan_awesome_bird_002",
+                        "title": "Awesome Bird",
+                        "thumbnails": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/bird_jinzhan/Awesome Bird Sticker by Jin.gif",
+                                "spec": "thumbnail_low"
+                            }
+                        ],
+                        "images": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/bird_jinzhan/Awesome Bird Sticker by Jin.gif",
+                                "spec": "original_high"
+                            }
+                        ],
+                        "tags": [
+                            "bird_jinzhan",
+                            "awesome",
+                            "bird"
+                        ],
+                        "format": "gif"
+                    },
+                    {
+                        "id": "sticker_bird_jinzhan_bird_dragging_003",
+                        "title": "Bird Dragging",
+                        "thumbnails": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/bird_jinzhan/Bird Dragging Sticker by Jin.gif",
+                                "spec": "thumbnail_low"
+                            }
+                        ],
+                        "images": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/bird_jinzhan/Bird Dragging Sticker by Jin.gif",
+                                "spec": "original_high"
+                            }
+                        ],
+                        "tags": [
+                            "bird_jinzhan",
+                            "bird",
+                            "dragging"
+                        ],
+                        "format": "gif"
+                    },
+                    {
+                        "id": "sticker_bird_jinzhan_bird_farting_004",
+                        "title": "Bird Farting",
+                        "thumbnails": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/bird_jinzhan/Bird Farting Sticker by Jin.gif",
+                                "spec": "thumbnail_low"
+                            }
+                        ],
+                        "images": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/bird_jinzhan/Bird Farting Sticker by Jin.gif",
+                                "spec": "original_high"
+                            }
+                        ],
+                        "tags": [
+                            "bird_jinzhan",
+                            "bird",
+                            "farting"
+                        ],
+                        "format": "gif"
+                    },
+                    {
+                        "id": "sticker_bird_jinzhan_bird_no_005",
+                        "title": "Bird No",
+                        "thumbnails": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/bird_jinzhan/Bird No Sticker by Jin.gif",
+                                "spec": "thumbnail_low"
+                            }
+                        ],
+                        "images": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/bird_jinzhan/Bird No Sticker by Jin.gif",
+                                "spec": "original_high"
+                            }
+                        ],
+                        "tags": [
+                            "bird_jinzhan",
+                            "bird",
+                            "no"
+                        ],
+                        "format": "gif"
+                    },
+                    {
+                        "id": "sticker_bird_jinzhan_bird_rolling_006",
+                        "title": "Bird Rolling",
+                        "thumbnails": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/bird_jinzhan/Bird Rolling Sticker by Jin.gif",
+                                "spec": "thumbnail_low"
+                            }
+                        ],
+                        "images": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/bird_jinzhan/Bird Rolling Sticker by Jin.gif",
+                                "spec": "original_high"
+                            }
+                        ],
+                        "tags": [
+                            "bird_jinzhan",
+                            "bird",
+                            "rolling"
+                        ],
+                        "format": "gif"
+                    },
+                    {
+                        "id": "sticker_bird_jinzhan_bird_smile_007",
+                        "title": "Bird Smile",
+                        "thumbnails": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/bird_jinzhan/Bird Smile Sticker by Jin.gif",
+                                "spec": "thumbnail_low"
+                            }
+                        ],
+                        "images": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/bird_jinzhan/Bird Smile Sticker by Jin.gif",
+                                "spec": "original_high"
+                            }
+                        ],
+                        "tags": [
+                            "bird_jinzhan",
+                            "bird",
+                            "smile"
+                        ],
+                        "format": "gif"
+                    },
+                    {
+                        "id": "sticker_bird_jinzhan_bird_what_008",
+                        "title": "Bird What",
+                        "thumbnails": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/bird_jinzhan/Bird What Sticker by Jin.gif",
+                                "spec": "thumbnail_low"
+                            }
+                        ],
+                        "images": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/bird_jinzhan/Bird What Sticker by Jin.gif",
+                                "spec": "original_high"
+                            }
+                        ],
+                        "tags": [
+                            "bird_jinzhan",
+                            "bird",
+                            "what"
+                        ],
+                        "format": "gif"
+                    },
+                    {
+                        "id": "sticker_bird_jinzhan_clap_bird_009",
+                        "title": "Clap Bird",
+                        "thumbnails": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/bird_jinzhan/Clap Bird Sticker by Jin.gif",
+                                "spec": "thumbnail_low"
+                            }
+                        ],
+                        "images": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/bird_jinzhan/Clap Bird Sticker by Jin.gif",
+                                "spec": "original_high"
+                            }
+                        ],
+                        "tags": [
+                            "bird_jinzhan",
+                            "clap",
+                            "bird"
+                        ],
+                        "format": "gif"
+                    },
+                    {
+                        "id": "sticker_bird_jinzhan_happy_cheers_010",
+                        "title": "Happy Cheers",
+                        "thumbnails": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/bird_jinzhan/Happy Cheers Sticker by Jin.gif",
+                                "spec": "thumbnail_low"
+                            }
+                        ],
+                        "images": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/bird_jinzhan/Happy Cheers Sticker by Jin.gif",
+                                "spec": "original_high"
+                            }
+                        ],
+                        "tags": [
+                            "bird_jinzhan",
+                            "happy",
+                            "cheers"
+                        ],
+                        "format": "gif"
+                    },
+                    {
+                        "id": "sticker_bird_jinzhan_laugh_laughing_011",
+                        "title": "Laugh Laughing",
+                        "thumbnails": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/bird_jinzhan/Laugh Laughing Sticker by Jin.gif",
+                                "spec": "thumbnail_low"
+                            }
+                        ],
+                        "images": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/bird_jinzhan/Laugh Laughing Sticker by Jin.gif",
+                                "spec": "original_high"
+                            }
+                        ],
+                        "tags": [
+                            "bird_jinzhan",
+                            "laugh",
+                            "laughing"
+                        ],
+                        "format": "gif"
+                    },
+                    {
+                        "id": "sticker_bird_jinzhan_look_hello_012",
+                        "title": "Look Hello",
+                        "thumbnails": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/bird_jinzhan/Look Hello Sticker by Jin.gif",
+                                "spec": "thumbnail_low"
+                            }
+                        ],
+                        "images": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/bird_jinzhan/Look Hello Sticker by Jin.gif",
+                                "spec": "original_high"
+                            }
+                        ],
+                        "tags": [
+                            "bird_jinzhan",
+                            "look",
+                            "hello"
+                        ],
+                        "format": "gif"
+                    },
+                    {
+                        "id": "sticker_bird_jinzhan_love_you_couple_013",
+                        "title": "Love You Couple",
+                        "thumbnails": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/bird_jinzhan/Love You Couple Sticker by Jin.gif",
+                                "spec": "thumbnail_low"
+                            }
+                        ],
+                        "images": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/bird_jinzhan/Love You Couple Sticker by Jin.gif",
+                                "spec": "original_high"
+                            }
+                        ],
+                        "tags": [
+                            "bird_jinzhan",
+                            "love",
+                            "couple"
+                        ],
+                        "format": "gif"
+                    },
+                    {
+                        "id": "sticker_bird_jinzhan_sad_cry_014",
+                        "title": "Sad Cry",
+                        "thumbnails": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/bird_jinzhan/Sad Cry Sticker by Jin.gif",
+                                "spec": "thumbnail_low"
+                            }
+                        ],
+                        "images": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/bird_jinzhan/Sad Cry Sticker by Jin.gif",
+                                "spec": "original_high"
+                            }
+                        ],
+                        "tags": [
+                            "bird_jinzhan",
+                            "sad",
+                            "cry"
+                        ],
+                        "format": "gif"
+                    },
+                    {
+                        "id": "sticker_bird_jinzhan_thanks_thank_you_015",
+                        "title": "Thanks Thank You",
+                        "thumbnails": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/bird_jinzhan/Thanks Thank You Sticker by Jin.gif",
+                                "spec": "thumbnail_low"
+                            }
+                        ],
+                        "images": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/bird_jinzhan/Thanks Thank You Sticker by Jin.gif",
+                                "spec": "original_high"
+                            }
+                        ],
+                        "tags": [
+                            "bird_jinzhan",
+                            "thanks",
+                            "thank you"
+                        ],
+                        "format": "gif"
+                    }
+                ]
+            },
+            {
+                "id": "dog_and_cat_jinzhan",
+                "title": "Dog and Cat Jinzhan Pack",
+                "description": "Enjoy these adorable dog and cat Jinzhan stickers!",
+                "thumbnails": [
+                    {
+                        "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/dog_and_cat_jinzhan/Angry Dog Sticker by Jin.gif"
+                    }
+                ],
+                "stickers": [
+                    {
+                        "id": "sticker_dog_and_cat_jinzhan_angry_dog_001",
+                        "title": "Angry Dog",
+                        "thumbnails": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/dog_and_cat_jinzhan/Angry Dog Sticker by Jin.gif",
+                                "spec": "thumbnail_low"
+                            }
+                        ],
+                        "images": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/dog_and_cat_jinzhan/Angry Dog Sticker by Jin.gif",
+                                "spec": "original_high"
+                            }
+                        ],
+                        "tags": [
+                            "dog_and_cat_jinzhan",
+                            "angry",
+                            "dog"
+                        ],
+                        "format": "gif"
+                    },
+                    {
+                        "id": "sticker_dog_and_cat_jinzhan_annoy_wake_up_002",
+                        "title": "Annoy Wake Up",
+                        "thumbnails": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/dog_and_cat_jinzhan/Annoy Wake Up Sticker by Jin.gif",
+                                "spec": "thumbnail_low"
+                            }
+                        ],
+                        "images": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/dog_and_cat_jinzhan/Annoy Wake Up Sticker by Jin.gif",
+                                "spec": "original_high"
+                            }
+                        ],
+                        "tags": [
+                            "dog_and_cat_jinzhan",
+                            "annoy",
+                            "wake up"
+                        ],
+                        "format": "gif"
+                    },
+                    {
+                        "id": "sticker_dog_and_cat_jinzhan_bored_mew_mew_003",
+                        "title": "Bored Mew Mew",
+                        "thumbnails": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/dog_and_cat_jinzhan/Bored Mew Mew Sticker by Jin.gif",
+                                "spec": "thumbnail_low"
+                            }
+                        ],
+                        "images": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/dog_and_cat_jinzhan/Bored Mew Mew Sticker by Jin.gif",
+                                "spec": "original_high"
+                            }
+                        ],
+                        "tags": [
+                            "dog_and_cat_jinzhan",
+                            "bored",
+                            "mew mew"
+                        ],
+                        "format": "gif"
+                    },
+                    {
+                        "id": "sticker_dog_and_cat_jinzhan_dog_digging_004",
+                        "title": "Dog Digging",
+                        "thumbnails": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/dog_and_cat_jinzhan/Dog Digging Sticker by Jin.gif",
+                                "spec": "thumbnail_low"
+                            }
+                        ],
+                        "images": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/dog_and_cat_jinzhan/Dog Digging Sticker by Jin.gif",
+                                "spec": "original_high"
+                            }
+                        ],
+                        "tags": [
+                            "dog_and_cat_jinzhan",
+                            "dog",
+                            "digging"
+                        ],
+                        "format": "gif"
+                    },
+                    {
+                        "id": "sticker_dog_and_cat_jinzhan_dog_lol_005",
+                        "title": "Dog Lol",
+                        "thumbnails": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/dog_and_cat_jinzhan/Dog Lol Sticker by Jin.gif",
+                                "spec": "thumbnail_low"
+                            }
+                        ],
+                        "images": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/dog_and_cat_jinzhan/Dog Lol Sticker by Jin.gif",
+                                "spec": "original_high"
+                            }
+                        ],
+                        "tags": [
+                            "dog_and_cat_jinzhan",
+                            "dog",
+                            "lol"
+                        ],
+                        "format": "gif"
+                    },
+                    {
+                        "id": "sticker_dog_and_cat_jinzhan_dog_what_006",
+                        "title": "Dog What",
+                        "thumbnails": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/dog_and_cat_jinzhan/Dog What Sticker by Jin.gif",
+                                "spec": "thumbnail_low"
+                            }
+                        ],
+                        "images": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/dog_and_cat_jinzhan/Dog What Sticker by Jin.gif",
+                                "spec": "original_high"
+                            }
+                        ],
+                        "tags": [
+                            "dog_and_cat_jinzhan",
+                            "dog",
+                            "what"
+                        ],
+                        "format": "gif"
+                    },
+                    {
+                        "id": "sticker_dog_and_cat_jinzhan_embarrassed_mew_mew_007",
+                        "title": "Embarrassed Mew Mew",
+                        "thumbnails": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/dog_and_cat_jinzhan/Embarrassed Mew Mew Sticker by Jin.gif",
+                                "spec": "thumbnail_low"
+                            }
+                        ],
+                        "images": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/dog_and_cat_jinzhan/Embarrassed Mew Mew Sticker by Jin.gif",
+                                "spec": "original_high"
+                            }
+                        ],
+                        "tags": [
+                            "dog_and_cat_jinzhan",
+                            "embarrassed",
+                            "mew mew"
+                        ],
+                        "format": "gif"
+                    },
+                    {
+                        "id": "sticker_dog_and_cat_jinzhan_excited_mew_mew_008",
+                        "title": "Excited Mew Mew",
+                        "thumbnails": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/dog_and_cat_jinzhan/Excited Mew Mew Sticker by Jin.gif",
+                                "spec": "thumbnail_low"
+                            }
+                        ],
+                        "images": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/dog_and_cat_jinzhan/Excited Mew Mew Sticker by Jin.gif",
+                                "spec": "original_high"
+                            }
+                        ],
+                        "tags": [
+                            "dog_and_cat_jinzhan",
+                            "excited",
+                            "mew mew"
+                        ],
+                        "format": "gif"
+                    },
+                    {
+                        "id": "sticker_dog_and_cat_jinzhan_happy_dog_009",
+                        "title": "Happy Dog (1)",
+                        "thumbnails": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/dog_and_cat_jinzhan/Happy Dog Sticker by Jin (1).gif",
+                                "spec": "thumbnail_low"
+                            }
+                        ],
+                        "images": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/dog_and_cat_jinzhan/Happy Dog Sticker by Jin (1).gif",
+                                "spec": "original_high"
+                            }
+                        ],
+                        "tags": [
+                            "dog_and_cat_jinzhan",
+                            "happy",
+                            "dog"
+                        ],
+                        "format": "gif"
+                    },
+                    {
+                        "id": "sticker_dog_and_cat_jinzhan_happy_dog_010",
+                        "title": "Happy Dog",
+                        "thumbnails": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/dog_and_cat_jinzhan/Happy Dog Sticker by Jin.gif",
+                                "spec": "thumbnail_low"
+                            }
+                        ],
+                        "images": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/dog_and_cat_jinzhan/Happy Dog Sticker by Jin.gif",
+                                "spec": "original_high"
+                            }
+                        ],
+                        "tags": [
+                            "dog_and_cat_jinzhan",
+                            "happy",
+                            "dog"
+                        ],
+                        "format": "gif"
+                    },
+                    {
+                        "id": "sticker_dog_and_cat_jinzhan_hungry_dog_011",
+                        "title": "Hungry Dog (1)",
+                        "thumbnails": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/dog_and_cat_jinzhan/Hungry Dog Sticker by Jin (1).gif",
+                                "spec": "thumbnail_low"
+                            }
+                        ],
+                        "images": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/dog_and_cat_jinzhan/Hungry Dog Sticker by Jin (1).gif",
+                                "spec": "original_high"
+                            }
+                        ],
+                        "tags": [
+                            "dog_and_cat_jinzhan",
+                            "hungry",
+                            "dog"
+                        ],
+                        "format": "gif"
+                    },
+                    {
+                        "id": "sticker_dog_and_cat_jinzhan_hungry_dog_012",
+                        "title": "Hungry Dog",
+                        "thumbnails": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/dog_and_cat_jinzhan/Hungry Dog Sticker by Jin.gif",
+                                "spec": "thumbnail_low"
+                            }
+                        ],
+                        "images": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/dog_and_cat_jinzhan/Hungry Dog Sticker by Jin.gif",
+                                "spec": "original_high"
+                            }
+                        ],
+                        "tags": [
+                            "dog_and_cat_jinzhan",
+                            "hungry",
+                            "dog"
+                        ],
+                        "format": "gif"
+                    },
+                    {
+                        "id": "sticker_dog_and_cat_jinzhan_i_love_you_hearts_013",
+                        "title": "I Love You Hearts",
+                        "thumbnails": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/dog_and_cat_jinzhan/I Love You Hearts Sticker by Jin.gif",
+                                "spec": "thumbnail_low"
+                            }
+                        ],
+                        "images": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/dog_and_cat_jinzhan/I Love You Hearts Sticker by Jin.gif",
+                                "spec": "original_high"
+                            }
+                        ],
+                        "tags": [
+                            "dog_and_cat_jinzhan",
+                            "love",
+                            "hearts"
+                        ],
+                        "format": "gif"
+                    },
+                    {
+                        "id": "sticker_dog_and_cat_jinzhan_lets_go_cat_014",
+                        "title": "Lets Go Cat",
+                        "thumbnails": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/dog_and_cat_jinzhan/Lets Go Cat Sticker by Jin.gif",
+                                "spec": "thumbnail_low"
+                            }
+                        ],
+                        "images": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/dog_and_cat_jinzhan/Lets Go Cat Sticker by Jin.gif",
+                                "spec": "original_high"
+                            }
+                        ],
+                        "tags": [
+                            "dog_and_cat_jinzhan",
+                            "lets go",
+                            "cat"
+                        ],
+                        "format": "gif"
+                    },
+                    {
+                        "id": "sticker_dog_and_cat_jinzhan_mew_mew_hug_015",
+                        "title": "Mew Mew Hug",
+                        "thumbnails": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/dog_and_cat_jinzhan/Mew Mew Hug Sticker by Jin.gif",
+                                "spec": "thumbnail_low"
+                            }
+                        ],
+                        "images": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/dog_and_cat_jinzhan/Mew Mew Hug Sticker by Jin.gif",
+                                "spec": "original_high"
+                            }
+                        ],
+                        "tags": [
+                            "dog_and_cat_jinzhan",
+                            "mew mew",
+                            "hug"
+                        ],
+                        "format": "gif"
+                    },
+                    {
+                        "id": "sticker_dog_and_cat_jinzhan_mew_mew_no_016",
+                        "title": "Mew Mew No (1)",
+                        "thumbnails": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/dog_and_cat_jinzhan/Mew Mew No Sticker by Jin (1).gif",
+                                "spec": "thumbnail_low"
+                            }
+                        ],
+                        "images": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/dog_and_cat_jinzhan/Mew Mew No Sticker by Jin (1).gif",
+                                "spec": "original_high"
+                            }
+                        ],
+                        "tags": [
+                            "dog_and_cat_jinzhan",
+                            "mew mew",
+                            "no"
+                        ],
+                        "format": "gif"
+                    },
+                    {
+                        "id": "sticker_dog_and_cat_jinzhan_mew_mew_no_017",
+                        "title": "Mew Mew No",
+                        "thumbnails": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/dog_and_cat_jinzhan/Mew Mew No Sticker by Jin.gif",
+                                "spec": "thumbnail_low"
+                            }
+                        ],
+                        "images": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/dog_and_cat_jinzhan/Mew Mew No Sticker by Jin.gif",
+                                "spec": "original_high"
+                            }
+                        ],
+                        "tags": [
+                            "dog_and_cat_jinzhan",
+                            "mew mew",
+                            "no"
+                        ],
+                        "format": "gif"
+                    },
+                    {
+                        "id": "sticker_dog_and_cat_jinzhan_mew_mew_sleeping_018",
+                        "title": "Mew Mew Sleeping",
+                        "thumbnails": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/dog_and_cat_jinzhan/Mew Mew Sleeping Sticker by Jin.gif",
+                                "spec": "thumbnail_low"
+                            }
+                        ],
+                        "images": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/dog_and_cat_jinzhan/Mew Mew Sleeping Sticker by Jin.gif",
+                                "spec": "original_high"
+                            }
+                        ],
+                        "tags": [
+                            "dog_and_cat_jinzhan",
+                            "mew mew",
+                            "sleeping"
+                        ],
+                        "format": "gif"
+                    },
+                    {
+                        "id": "sticker_dog_and_cat_jinzhan_mew_mew_what_019",
+                        "title": "Mew Mew What",
+                        "thumbnails": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/dog_and_cat_jinzhan/Mew Mew What Sticker by Jin.gif",
+                                "spec": "thumbnail_low"
+                            }
+                        ],
+                        "images": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/dog_and_cat_jinzhan/Mew Mew What Sticker by Jin.gif",
+                                "spec": "original_high"
+                            }
+                        ],
+                        "tags": [
+                            "dog_and_cat_jinzhan",
+                            "mew mew",
+                            "what"
+                        ],
+                        "format": "gif"
+                    },
+                    {
+                        "id": "sticker_dog_and_cat_jinzhan_mew_mew_yes_020",
+                        "title": "Mew Mew Yes",
+                        "thumbnails": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/dog_and_cat_jinzhan/Mew Mew Yes Sticker by Jin.gif",
+                                "spec": "thumbnail_low"
+                            }
+                        ],
+                        "images": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/dog_and_cat_jinzhan/Mew Mew Yes Sticker by Jin.gif",
+                                "spec": "original_high"
+                            }
+                        ],
+                        "tags": [
+                            "dog_and_cat_jinzhan",
+                            "mew mew",
+                            "yes"
+                        ],
+                        "format": "gif"
+                    },
+                    {
+                        "id": "sticker_dog_and_cat_jinzhan_om_nom_eating_021",
+                        "title": "Om Nom Eating",
+                        "thumbnails": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/dog_and_cat_jinzhan/Om Nom Eating Sticker by Jin.gif",
+                                "spec": "thumbnail_low"
+                            }
+                        ],
+                        "images": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/dog_and_cat_jinzhan/Om Nom Eating Sticker by Jin.gif",
+                                "spec": "original_high"
+                            }
+                        ],
+                        "tags": [
+                            "dog_and_cat_jinzhan",
+                            "om nom",
+                            "eating"
+                        ],
+                        "format": "gif"
+                    },
+                    {
+                        "id": "sticker_dog_and_cat_jinzhan_sad_head_pat_022",
+                        "title": "Sad Head Pat",
+                        "thumbnails": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/dog_and_cat_jinzhan/Sad Head Pat Sticker by Jin.gif",
+                                "spec": "thumbnail_low"
+                            }
+                        ],
+                        "images": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/dog_and_cat_jinzhan/Sad Head Pat Sticker by Jin.gif",
+                                "spec": "original_high"
+                            }
+                        ],
+                        "tags": [
+                            "dog_and_cat_jinzhan",
+                            "sad",
+                            "head pat"
+                        ],
+                        "format": "gif"
+                    },
+                    {
+                        "id": "sticker_dog_and_cat_jinzhan_staring_paper_bag_023",
+                        "title": "Staring Paper Bag",
+                        "thumbnails": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/dog_and_cat_jinzhan/Staring Paper Bag Sticker by Jin.gif",
+                                "spec": "thumbnail_low"
+                            }
+                        ],
+                        "images": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/dog_and_cat_jinzhan/Staring Paper Bag Sticker by Jin.gif",
+                                "spec": "original_high"
+                            }
+                        ],
+                        "tags": [
+                            "dog_and_cat_jinzhan",
+                            "staring",
+                            "paper bag"
+                        ],
+                        "format": "gif"
+                    },
+                    {
+                        "id": "sticker_dog_and_cat_jinzhan_tired_mew_mew_024",
+                        "title": "Tired Mew Mew",
+                        "thumbnails": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/dog_and_cat_jinzhan/Tired Mew Mew Sticker by Jin.gif",
+                                "spec": "thumbnail_low"
+                            }
+                        ],
+                        "images": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/dog_and_cat_jinzhan/Tired Mew Mew Sticker by Jin.gif",
+                                "spec": "original_high"
+                            }
+                        ],
+                        "tags": [
+                            "dog_and_cat_jinzhan",
+                            "tired",
+                            "mew mew"
+                        ],
+                        "format": "gif"
+                    }
+                ]
+            },
+            {
+                "id": "bunny_is_moving",
+                "title": "Bunny is Moving Pack",
+                "description": "Enjoy these cute and lively bunny and cat stickers!",
+                "thumbnails": [
+                    {
+                        "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/bunny_is_moving/Angry Bunny Sticker by bunny_is_moving.gif"
+                    }
+                ],
+                "stickers": [
+                    {
+                        "id": "sticker_bunny_is_moving_angry_bunny_001",
+                        "title": "Angry Bunny",
+                        "thumbnails": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/bunny_is_moving/Angry Bunny Sticker by bunny_is_moving.gif",
+                                "spec": "thumbnail_low"
+                            }
+                        ],
+                        "images": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/bunny_is_moving/Angry Bunny Sticker by bunny_is_moving.gif",
+                                "spec": "original_high"
+                            }
+                        ],
+                        "tags": [
+                            "bunny_is_moving",
+                            "angry",
+                            "bunny"
+                        ],
+                        "format": "gif"
+                    },
+                    {
+                        "id": "sticker_bunny_is_moving_angry_cat_002",
+                        "title": "Angry Cat",
+                        "thumbnails": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/bunny_is_moving/Angry Cat Sticker by bunny_is_moving.gif",
+                                "spec": "thumbnail_low"
+                            }
+                        ],
+                        "images": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/bunny_is_moving/Angry Cat Sticker by bunny_is_moving.gif",
+                                "spec": "original_high"
+                            }
+                        ],
+                        "tags": [
+                            "bunny_is_moving",
+                            "angry",
+                            "cat"
+                        ],
+                        "format": "gif"
+                    },
+                    {
+                        "id": "sticker_bunny_is_moving_awesome_sunglasses_003",
+                        "title": "Awesome Sunglasses",
+                        "thumbnails": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/bunny_is_moving/Awesome Sunglasses Sticker by bunny_is_moving.gif",
+                                "spec": "thumbnail_low"
+                            }
+                        ],
+                        "images": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/bunny_is_moving/Awesome Sunglasses Sticker by bunny_is_moving.gif",
+                                "spec": "original_high"
+                            }
+                        ],
+                        "tags": [
+                            "bunny_is_moving",
+                            "awesome",
+                            "sunglasses"
+                        ],
+                        "format": "gif"
+                    },
+                    {
+                        "id": "sticker_bunny_is_moving_bunny_kiss_004",
+                        "title": "Bunny Kiss",
+                        "thumbnails": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/bunny_is_moving/Bunny Kiss Sticker by bunny_is_moving.gif",
+                                "spec": "thumbnail_low"
+                            }
+                        ],
+                        "images": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/bunny_is_moving/Bunny Kiss Sticker by bunny_is_moving.gif",
+                                "spec": "original_high"
+                            }
+                        ],
+                        "tags": [
+                            "bunny_is_moving",
+                            "bunny",
+                            "kiss"
+                        ],
+                        "format": "gif"
+                    },
+                    {
+                        "id": "sticker_bunny_is_moving_bunny_moving_005",
+                        "title": "Bunny Moving",
+                        "thumbnails": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/bunny_is_moving/Bunny Moving Sticker by bunny_is_moving.gif",
+                                "spec": "thumbnail_low"
+                            }
+                        ],
+                        "images": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/bunny_is_moving/Bunny Moving Sticker by bunny_is_moving.gif",
+                                "spec": "original_high"
+                            }
+                        ],
+                        "tags": [
+                            "bunny_is_moving",
+                            "bunny",
+                            "moving"
+                        ],
+                        "format": "gif"
+                    },
+                    {
+                        "id": "sticker_bunny_is_moving_bunny_no_006",
+                        "title": "Bunny No (1)",
+                        "thumbnails": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/bunny_is_moving/Bunny No Sticker by bunny_is_moving (1).gif",
+                                "spec": "thumbnail_low"
+                            }
+                        ],
+                        "images": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/bunny_is_moving/Bunny No Sticker by bunny_is_moving (1).gif",
+                                "spec": "original_high"
+                            }
+                        ],
+                        "tags": [
+                            "bunny_is_moving",
+                            "bunny",
+                            "no"
+                        ],
+                        "format": "gif"
+                    },
+                    {
+                        "id": "sticker_bunny_is_moving_bunny_no_007",
+                        "title": "Bunny No (2)",
+                        "thumbnails": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/bunny_is_moving/Bunny No Sticker by bunny_is_moving (2).gif",
+                                "spec": "thumbnail_low"
+                            }
+                        ],
+                        "images": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/bunny_is_moving/Bunny No Sticker by bunny_is_moving (2).gif",
+                                "spec": "original_high"
+                            }
+                        ],
+                        "tags": [
+                            "bunny_is_moving",
+                            "bunny",
+                            "no"
+                        ],
+                        "format": "gif"
+                    },
+                    {
+                        "id": "sticker_bunny_is_moving_bunny_no_008",
+                        "title": "Bunny No",
+                        "thumbnails": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/bunny_is_moving/Bunny No Sticker by bunny_is_moving.gif",
+                                "spec": "thumbnail_low"
+                            }
+                        ],
+                        "images": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/bunny_is_moving/Bunny No Sticker by bunny_is_moving.gif",
+                                "spec": "original_high"
+                            }
+                        ],
+                        "tags": [
+                            "bunny_is_moving",
+                            "bunny",
+                            "no"
+                        ],
+                        "format": "gif"
+                    },
+                    {
+                        "id": "sticker_bunny_is_moving_bunny_rabbit_009",
+                        "title": "Bunny Rabbit (1)",
+                        "thumbnails": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/bunny_is_moving/Bunny Rabbit Sticker by bunny_is_moving (1).gif",
+                                "spec": "thumbnail_low"
+                            }
+                        ],
+                        "images": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/bunny_is_moving/Bunny Rabbit Sticker by bunny_is_moving (1).gif",
+                                "spec": "original_high"
+                            }
+                        ],
+                        "tags": [
+                            "bunny_is_moving",
+                            "bunny",
+                            "rabbit"
+                        ],
+                        "format": "gif"
+                    },
+                    {
+                        "id": "sticker_bunny_is_moving_bunny_rabbit_010",
+                        "title": "Bunny Rabbit",
+                        "thumbnails": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/bunny_is_moving/Bunny Rabbit Sticker by bunny_is_moving.gif",
+                                "spec": "thumbnail_low"
+                            }
+                        ],
+                        "images": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/bunny_is_moving/Bunny Rabbit Sticker by bunny_is_moving.gif",
+                                "spec": "original_high"
+                            }
+                        ],
+                        "tags": [
+                            "bunny_is_moving",
+                            "bunny",
+                            "rabbit"
+                        ],
+                        "format": "gif"
+                    },
+                    {
+                        "id": "sticker_bunny_is_moving_cat_smile_011",
+                        "title": "Cat Smile",
+                        "thumbnails": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/bunny_is_moving/Cat Smile Sticker by bunny_is_moving.gif",
+                                "spec": "thumbnail_low"
+                            }
+                        ],
+                        "images": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/bunny_is_moving/Cat Smile Sticker by bunny_is_moving.gif",
+                                "spec": "original_high"
+                            }
+                        ],
+                        "tags": [
+                            "bunny_is_moving",
+                            "cat",
+                            "smile"
+                        ],
+                        "format": "gif"
+                    },
+                    {
+                        "id": "sticker_bunny_is_moving_cat_012",
+                        "title": "Cat",
+                        "thumbnails": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/bunny_is_moving/Cat Sticker by bunny_is_moving.gif",
+                                "spec": "thumbnail_low"
+                            }
+                        ],
+                        "images": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/bunny_is_moving/Cat Sticker by bunny_is_moving.gif",
+                                "spec": "original_high"
+                            }
+                        ],
+                        "tags": [
+                            "bunny_is_moving",
+                            "cat"
+                        ],
+                        "format": "gif"
+                    },
+                    {
+                        "id": "sticker_bunny_is_moving_dance_dancing_013",
+                        "title": "Dance Dancing",
+                        "thumbnails": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/bunny_is_moving/Dance Dancing Sticker by bunny_is_moving.gif",
+                                "spec": "thumbnail_low"
+                            }
+                        ],
+                        "images": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/bunny_is_moving/Dance Dancing Sticker by bunny_is_moving.gif",
+                                "spec": "original_high"
+                            }
+                        ],
+                        "tags": [
+                            "bunny_is_moving",
+                            "dance",
+                            "dancing"
+                        ],
+                        "format": "gif"
+                    },
+                    {
+                        "id": "sticker_bunny_is_moving_happy_dance_014",
+                        "title": "Happy Dance",
+                        "thumbnails": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/bunny_is_moving/Happy Dance Sticker by bunny_is_moving.gif",
+                                "spec": "thumbnail_low"
+                            }
+                        ],
+                        "images": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/bunny_is_moving/Happy Dance Sticker by bunny_is_moving.gif",
+                                "spec": "original_high"
+                            }
+                        ],
+                        "tags": [
+                            "bunny_is_moving",
+                            "happy",
+                            "dance"
+                        ],
+                        "format": "gif"
+                    },
+                    {
+                        "id": "sticker_bunny_is_moving_loop_bunny_015",
+                        "title": "Loop Bunny",
+                        "thumbnails": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/bunny_is_moving/Loop Bunny Sticker by bunny_is_moving.gif",
+                                "spec": "thumbnail_low"
+                            }
+                        ],
+                        "images": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/bunny_is_moving/Loop Bunny Sticker by bunny_is_moving.gif",
+                                "spec": "original_high"
+                            }
+                        ],
+                        "tags": [
+                            "bunny_is_moving",
+                            "loop",
+                            "bunny"
+                        ],
+                        "format": "gif"
+                    },
+                    {
+                        "id": "sticker_bunny_is_moving_loop_drinking_016",
+                        "title": "Loop Drinking",
+                        "thumbnails": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/bunny_is_moving/Loop Drinking Sticker by bunny_is_moving.gif",
+                                "spec": "thumbnail_low"
+                            }
+                        ],
+                        "images": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/bunny_is_moving/Loop Drinking Sticker by bunny_is_moving.gif",
+                                "spec": "original_high"
+                            }
+                        ],
+                        "tags": [
+                            "bunny_is_moving",
+                            "loop",
+                            "drinking"
+                        ],
+                        "format": "gif"
+                    },
+                    {
+                        "id": "sticker_bunny_is_moving_loop_scared_017",
+                        "title": "Loop Scared",
+                        "thumbnails": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/bunny_is_moving/Loop 嚇到 Sticker by bunny_is_moving.gif",
+                                "spec": "thumbnail_low"
+                            }
+                        ],
+                        "images": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/bunny_is_moving/Loop 嚇到 Sticker by bunny_is_moving.gif",
+                                "spec": "original_high"
+                            }
+                        ],
+                        "tags": [
+                            "bunny_is_moving",
+                            "loop",
+                            "scared"
+                        ],
+                        "format": "gif"
+                    },
+                    {
+                        "id": "sticker_bunny_is_moving_sad_bunny_018",
+                        "title": "Sad Bunny",
+                        "thumbnails": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/bunny_is_moving/Sad Bunny Sticker by bunny_is_moving.gif",
+                                "spec": "thumbnail_low"
+                            }
+                        ],
+                        "images": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/bunny_is_moving/Sad Bunny Sticker by bunny_is_moving.gif",
+                                "spec": "original_high"
+                            }
+                        ],
+                        "tags": [
+                            "bunny_is_moving",
+                            "sad",
+                            "bunny"
+                        ],
+                        "format": "gif"
+                    }
+                ]
+            },
+            {
+                "id": "breadtree",
+                "title": "Bread Tree Pack",
+                "description": "Enjoy these fun and festive Bread Tree stickers!",
+                "thumbnails": [
+                    {
+                        "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/breadtree/Beer Cheers Sticker by BREAD TREE.gif"
+                    }
+                ],
+                "stickers": [
+                    {
+                        "id": "sticker_breadtree_beer_cheers_001",
+                        "title": "Beer Cheers",
+                        "thumbnails": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/breadtree/Beer Cheers Sticker by BREAD TREE.gif",
+                                "spec": "thumbnail_low"
+                            }
+                        ],
+                        "images": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/breadtree/Beer Cheers Sticker by BREAD TREE.gif",
+                                "spec": "original_high"
+                            }
+                        ],
+                        "tags": [
+                            "breadtree",
+                            "beer",
+                            "cheers"
+                        ],
+                        "format": "gif"
+                    },
+                    {
+                        "id": "sticker_breadtree_btnewyear_002",
+                        "title": "Btnewyear",
+                        "thumbnails": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/breadtree/Btnewyear Sticker by BREAD TREE.gif",
+                                "spec": "thumbnail_low"
+                            }
+                        ],
+                        "images": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/breadtree/Btnewyear Sticker by BREAD TREE.gif",
+                                "spec": "original_high"
+                            }
+                        ],
+                        "tags": [
+                            "breadtree",
+                            "new year"
+                        ],
+                        "format": "gif"
+                    },
+                    {
+                        "id": "sticker_breadtree_clap_applause_003",
+                        "title": "Clap Applause",
+                        "thumbnails": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/breadtree/Clap Applause Sticker by BREAD TREE.gif",
+                                "spec": "thumbnail_low"
+                            }
+                        ],
+                        "images": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/breadtree/Clap Applause Sticker by BREAD TREE.gif",
+                                "spec": "original_high"
+                            }
+                        ],
+                        "tags": [
+                            "breadtree",
+                            "clap",
+                            "applause"
+                        ],
+                        "format": "gif"
+                    },
+                    {
+                        "id": "sticker_breadtree_emoji_hello_004",
+                        "title": "Emoji Hello",
+                        "thumbnails": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/breadtree/Emoji Hello Sticker by BREAD TREE.gif",
+                                "spec": "thumbnail_low"
+                            }
+                        ],
+                        "images": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/breadtree/Emoji Hello Sticker by BREAD TREE.gif",
+                                "spec": "original_high"
+                            }
+                        ],
+                        "tags": [
+                            "breadtree",
+                            "emoji",
+                            "hello"
+                        ],
+                        "format": "gif"
+                    },
+                    {
+                        "id": "sticker_breadtree_emoji_005",
+                        "title": "Emoji (1)",
+                        "thumbnails": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/breadtree/Emoji Sticker by BREAD TREE (1).gif",
+                                "spec": "thumbnail_low"
+                            }
+                        ],
+                        "images": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/breadtree/Emoji Sticker by BREAD TREE (1).gif",
+                                "spec": "original_high"
+                            }
+                        ],
+                        "tags": [
+                            "breadtree",
+                            "emoji"
+                        ],
+                        "format": "gif"
+                    },
+                    {
+                        "id": "sticker_breadtree_emoji_006",
+                        "title": "Emoji (10)",
+                        "thumbnails": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/breadtree/Emoji Sticker by BREAD TREE (10).gif",
+                                "spec": "thumbnail_low"
+                            }
+                        ],
+                        "images": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/breadtree/Emoji Sticker by BREAD TREE (10).gif",
+                                "spec": "original_high"
+                            }
+                        ],
+                        "tags": [
+                            "breadtree",
+                            "emoji"
+                        ],
+                        "format": "gif"
+                    },
+                    {
+                        "id": "sticker_breadtree_emoji_007",
+                        "title": "Emoji (11)",
+                        "thumbnails": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/breadtree/Emoji Sticker by BREAD TREE (11).gif",
+                                "spec": "thumbnail_low"
+                            }
+                        ],
+                        "images": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/breadtree/Emoji Sticker by BREAD TREE (11).gif",
+                                "spec": "original_high"
+                            }
+                        ],
+                        "tags": [
+                            "breadtree",
+                            "emoji"
+                        ],
+                        "format": "gif"
+                    },
+                    {
+                        "id": "sticker_breadtree_emoji_008",
+                        "title": "Emoji (12)",
+                        "thumbnails": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/breadtree/Emoji Sticker by BREAD TREE (12).gif",
+                                "spec": "thumbnail_low"
+                            }
+                        ],
+                        "images": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/breadtree/Emoji Sticker by BREAD TREE (12).gif",
+                                "spec": "original_high"
+                            }
+                        ],
+                        "tags": [
+                            "breadtree",
+                            "emoji"
+                        ],
+                        "format": "gif"
+                    },
+                    {
+                        "id": "sticker_breadtree_emoji_009",
+                        "title": "Emoji (2)",
+                        "thumbnails": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/breadtree/Emoji Sticker by BREAD TREE (2).gif",
+                                "spec": "thumbnail_low"
+                            }
+                        ],
+                        "images": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/breadtree/Emoji Sticker by BREAD TREE (2).gif",
+                                "spec": "original_high"
+                            }
+                        ],
+                        "tags": [
+                            "breadtree",
+                            "emoji"
+                        ],
+                        "format": "gif"
+                    },
+                    {
+                        "id": "sticker_breadtree_emoji_010",
+                        "title": "Emoji (3)",
+                        "thumbnails": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/breadtree/Emoji Sticker by BREAD TREE (3).gif",
+                                "spec": "thumbnail_low"
+                            }
+                        ],
+                        "images": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/breadtree/Emoji Sticker by BREAD TREE (3).gif",
+                                "spec": "original_high"
+                            }
+                        ],
+                        "tags": [
+                            "breadtree",
+                            "emoji"
+                        ],
+                        "format": "gif"
+                    },
+                    {
+                        "id": "sticker_breadtree_emoji_011",
+                        "title": "Emoji (4)",
+                        "thumbnails": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/breadtree/Emoji Sticker by BREAD TREE (4).gif",
+                                "spec": "thumbnail_low"
+                            }
+                        ],
+                        "images": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/breadtree/Emoji Sticker by BREAD TREE (4).gif",
+                                "spec": "original_high"
+                            }
+                        ],
+                        "tags": [
+                            "breadtree",
+                            "emoji"
+                        ],
+                        "format": "gif"
+                    },
+                    {
+                        "id": "sticker_breadtree_emoji_012",
+                        "title": "Emoji (5)",
+                        "thumbnails": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/breadtree/Emoji Sticker by BREAD TREE (5).gif",
+                                "spec": "thumbnail_low"
+                            }
+                        ],
+                        "images": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/breadtree/Emoji Sticker by BREAD TREE (5).gif",
+                                "spec": "original_high"
+                            }
+                        ],
+                        "tags": [
+                            "breadtree",
+                            "emoji"
+                        ],
+                        "format": "gif"
+                    },
+                    {
+                        "id": "sticker_breadtree_emoji_013",
+                        "title": "Emoji (6)",
+                        "thumbnails": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/breadtree/Emoji Sticker by BREAD TREE (6).gif",
+                                "spec": "thumbnail_low"
+                            }
+                        ],
+                        "images": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/breadtree/Emoji Sticker by BREAD TREE (6).gif",
+                                "spec": "original_high"
+                            }
+                        ],
+                        "tags": [
+                            "breadtree",
+                            "emoji"
+                        ],
+                        "format": "gif"
+                    },
+                    {
+                        "id": "sticker_breadtree_emoji_014",
+                        "title": "Emoji (7)",
+                        "thumbnails": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/breadtree/Emoji Sticker by BREAD TREE (7).gif",
+                                "spec": "thumbnail_low"
+                            }
+                        ],
+                        "images": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/breadtree/Emoji Sticker by BREAD TREE (7).gif",
+                                "spec": "original_high"
+                            }
+                        ],
+                        "tags": [
+                            "breadtree",
+                            "emoji"
+                        ],
+                        "format": "gif"
+                    },
+                    {
+                        "id": "sticker_breadtree_emoji_015",
+                        "title": "Emoji (8)",
+                        "thumbnails": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/breadtree/Emoji Sticker by BREAD TREE (8).gif",
+                                "spec": "thumbnail_low"
+                            }
+                        ],
+                        "images": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/breadtree/Emoji Sticker by BREAD TREE (8).gif",
+                                "spec": "original_high"
+                            }
+                        ],
+                        "tags": [
+                            "breadtree",
+                            "emoji"
+                        ],
+                        "format": "gif"
+                    },
+                    {
+                        "id": "sticker_breadtree_emoji_016",
+                        "title": "Emoji (9)",
+                        "thumbnails": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/breadtree/Emoji Sticker by BREAD TREE (9).gif",
+                                "spec": "thumbnail_low"
+                            }
+                        ],
+                        "images": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/breadtree/Emoji Sticker by BREAD TREE (9).gif",
+                                "spec": "original_high"
+                            }
+                        ],
+                        "tags": [
+                            "breadtree",
+                            "emoji"
+                        ],
+                        "format": "gif"
+                    },
+                    {
+                        "id": "sticker_breadtree_emoji_017",
+                        "title": "Emoji",
+                        "thumbnails": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/breadtree/Emoji Sticker by BREAD TREE.gif",
+                                "spec": "thumbnail_low"
+                            }
+                        ],
+                        "images": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/breadtree/Emoji Sticker by BREAD TREE.gif",
+                                "spec": "original_high"
+                            }
+                        ],
+                        "tags": [
+                            "breadtree",
+                            "emoji"
+                        ],
+                        "format": "gif"
+                    },
+                    {
+                        "id": "sticker_breadtree_happy_birthday_018",
+                        "title": "Happy Birthday",
+                        "thumbnails": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/breadtree/Happy Birthday Sticker by BREAD TREE.gif",
+                                "spec": "thumbnail_low"
+                            }
+                        ],
+                        "images": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/breadtree/Happy Birthday Sticker by BREAD TREE.gif",
+                                "spec": "original_high"
+                            }
+                        ],
+                        "tags": [
+                            "breadtree",
+                            "happy",
+                            "birthday"
+                        ],
+                        "format": "gif"
+                    },
+                    {
+                        "id": "sticker_breadtree_on_the_way_running_019",
+                        "title": "On The Way Running",
+                        "thumbnails": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/breadtree/On The Way Running Sticker by BREAD TREE.gif",
+                                "spec": "thumbnail_low"
+                            }
+                        ],
+                        "images": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/breadtree/On The Way Running Sticker by BREAD TREE.gif",
+                                "spec": "original_high"
+                            }
+                        ],
+                        "tags": [
+                            "breadtree",
+                            "on the way",
+                            "running"
+                        ],
+                        "format": "gif"
+                    },
+                    {
+                        "id": "sticker_breadtree_pig_piggy_020",
+                        "title": "Pig Piggy (1)",
+                        "thumbnails": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/breadtree/Pig Piggy Sticker by BREAD TREE (1).gif",
+                                "spec": "thumbnail_low"
+                            }
+                        ],
+                        "images": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/breadtree/Pig Piggy Sticker by BREAD TREE (1).gif",
+                                "spec": "original_high"
+                            }
+                        ],
+                        "tags": [
+                            "breadtree",
+                            "pig",
+                            "piggy"
+                        ],
+                        "format": "gif"
+                    },
+                    {
+                        "id": "sticker_breadtree_pig_piggy_021",
+                        "title": "Pig Piggy (2)",
+                        "thumbnails": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/breadtree/Pig Piggy Sticker by BREAD TREE (2).gif",
+                                "spec": "thumbnail_low"
+                            }
+                        ],
+                        "images": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/breadtree/Pig Piggy Sticker by BREAD TREE (2).gif",
+                                "spec": "original_high"
+                            }
+                        ],
+                        "tags": [
+                            "breadtree",
+                            "pig",
+                            "piggy"
+                        ],
+                        "format": "gif"
+                    },
+                    {
+                        "id": "sticker_breadtree_pig_piggy_022",
+                        "title": "Pig Piggy",
+                        "thumbnails": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/breadtree/Pig Piggy Sticker by BREAD TREE.gif",
+                                "spec": "thumbnail_low"
+                            }
+                        ],
+                        "images": [
+                            {
+                                "url": "https://s3.hn-1.cloud.cmctelecom.vn/prod/sticker/breadtree/Pig Piggy Sticker by BREAD TREE.gif",
+                                "spec": "original_high"
+                            }
+                        ],
+                        "tags": [
+                            "breadtree",
+                            "pig",
+                            "piggy"
+                        ],
+                        "format": "gif"
+                    }
+                ]
+            }
+        ]
+    }
+}

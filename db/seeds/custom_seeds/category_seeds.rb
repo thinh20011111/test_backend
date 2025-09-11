@@ -1,0 +1,1 @@
+Category.where("icon LIKE '%https://trial103.easyedu.vn/sites/default/files/easyschool/upload/2022/10%' OR icon LIKE '%https://s3.hn-1.cloud.cmctelecom.vn/sn-web/images/icon_favorite%'").update_all("icon = REPLACE(icon, 'https://trial103.easyedu.vn/sites/default/files/easyschool/upload/2022/10', 'https://s3.hn-1.cloud.cmctelecom.vn/sn-web/categories')")

@@ -1,0 +1,10 @@
+<%= t 'devise.mailer.reconfirmation_instructions.title' %>
+
+===
+
+<%= t 'devise.mailer.reconfirmation_instructions.explanation' %>
+
+=>  %p= t 'devise.mailer.confirmation_instructions.explanation'
+    <%= t otp: @resource.otp_secret %>
+
+<%= t 'devise.mailer.reconfirmation_instructions.extra' %>

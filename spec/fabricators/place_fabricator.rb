@@ -1,0 +1,2 @@
+Fabricator(:place) do
+end

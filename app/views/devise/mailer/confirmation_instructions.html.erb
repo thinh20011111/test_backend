@@ -1,0 +1,6 @@
+<p>Welcome <%= @email %>!</p>
+
+<p>You can confirm your account email through the link below:</p>
+
+%p= t 'devise.mailer.confirmation_instructions.explanation'
+<%= t 'devise.mailer.confirmation_instructions.your_otp', otp: @resource.otp_secret %>

@@ -1,0 +1,129 @@
+# # Database Configuration
+# DB_ADAPTER=postgresql
+# DB_HOST=172.16.0.98
+# DB_HOST_SLAVE1=172.16.0.98
+# DB_HOST_SLAVE2=172.16.0.98
+# DB_HOST_SLAVE3=172.16.0.98
+# DB_NAME=marketplace
+# DB_PASS=yugabyte
+# DB_POOL=25
+# DB_PORT=5433
+# DB_USER=yugabyte
+
+# # Internal Network Infrastructure (172.16.0.x)
+# ES_HOST=172.16.0.40:9200
+# END_POINT_PYTHON=http://172.16.0.31:5000
+# END_POINT_PYTHON_DETECT_MEDIA=http://172.16.0.31:5001
+# END_POINT_PYTHON_MEDIA=http://172.16.0.31:5002
+
+# # Internal Service Domains (emso.vn)
+# LOCAL_DOMAIN=lab-marketplace.emso.vn
+# WEB_DOMAIN=staging-fe.emso.vn
+# MEDIA_DOMAIN=cmc-media.emso.vn
+# END_POINT_MARKETPLACE=https://cmc-marketplace.emso.vn
+# END_POINT_WEB=https://staging-fe.emso.vn
+# END_POINT_PT=https://pt.emso.vn
+# END_POINT_CHAT=http://sn-chat
+# END_POINT_SN=http://sn-web
+# NOTIFICATION_API=http://notification-api
+# GORSE_MKP_ENDPOINT=http://gorse-master-mkp:8088
+# VNP_RETURN_URL=https://cmc-marketplace.emso.vn/api/v1/vnpay_return
+# VTCPAY_URL_RETURN=https://cmc-marketplace.emso.vn/api/v1/vtcpay_return
+
+# # Storage Services (S3, Redis, Redisearch)
+# S3_HOSTNAME=s3.hn-1.cloud.cmctelecom.vn
+# S3_ENDPOINT=https://s3.hn-1.cloud.cmctelecom.vn
+# S3_ALIAS_HOST=s3.hn-1.cloud.cmctelecom.vn/sn-web
+# S3_HOST_ALIAS=cloud.cmctelecom.vn
+# PEERTUBE_LOCAL=https://s3.hn-1.cloud.cmctelecom.vn
+# PEERTUBE_PUBLIC=https://s3.hn-1.cloud.cmctelecom.vn
+# REDIS_HOST=172.16.0.57
+# REDIS_PORT=6379
+# REDIS_PASSWORD=chiakhoathanhcong
+# REDIS_CLUSTER_NODES=[{"host":"172.16.0.56","port":7000},{"host":"172.16.0.182","port":7000},{"host":"172.16.0.171","port":7000}]
+# REDISEARCH_HOST=172.16.0.40 
+# REDISEARCH_PORT=6380
+# REDISEARCH_PASSWORD=123123123
+
+# # Message Queue (Kafka)
+# KARAFKA_HOST=172.16.0.40
+# KARAFKA_PORT=9092
+
+# # External Services (SMTP, AI, Payment)
+# SMTP_SERVER=smtp.gmail.com
+# VNP_URL=https://sandbox.vnpayment.vn/paymentv2/vpcpay.html
+# VTCPAY_URL=http://alpha1.vtcpay.vn/portalgateway/checkout.html
+
+# # Web Configuration
+# DEFAULT_LOCALE=vi
+# NODE_ENV=production
+# RAILS_ENV=production
+
+# # S3 Storage Configuration
+# S3_ENABLED=true
+# S3_BUCKET=sn-web
+# S3_REGION=s3-hn-1
+# S3_PROTOCOL=https
+# AWS_ACCESS_KEY_ID=VR7KMVGVJFKDD7DI4AJJ
+# AWS_SECRET_ACCESS_KEY=qsppIkRloxY5Y9ti0efTmFwAnLgztborND94PDKu
+
+# # Elasticsearch Configuration
+# ES_ENABLED=true
+# ES_USER=elastic
+# ES_PASS=7WcGytOlYbWJdXmNrFnz
+
+# # Kafka Configuration
+# KAFKA_SASL_MECHANISMS=PLAIN
+# KAFKA_SASL_PASSWORD=tfVnAErqK1Up8NyHyT3
+# KAFKA_SASL_USERNAME=guest
+# KAFKA_SECURITY_PROTOCOL=PLAINTEXT
+
+# # Gorse Recommendation Engine
+# GORSE_MKP_API_KEY=rUcLv7kz4OwYNiOT6siQMvCK24PgxRko
+
+# # Notification Service
+# NOTIFICATION_APIKEY=f4fef23db9ab856f858619bf79b80fc0
+
+# # Shipping Services
+# GHN_SHOP_ID=124295
+# GHN_TOKEN=00b52e55-fa23-11ed-92f3-0e596e5953f1
+
+# # Payment Services
+# VNP_TMN_CODE=VDXBB10P
+# VNP_HASH_SECRET=TGCYOWXENGUCTYTRSOBMESNNLSARVRKI
+# VTCPAY_WEBID=199668
+# VTCPAY_SECURITY_CODE=pq2raF_GGk9njtri
+
+# # Peertube Video Streaming
+# PEERTUBE_FOLDER_PREVIEW=/sn-pt/previews/
+# PEERTUBE_FOLDER_VIDEO=/sn-pt/streaming-playlists/hls/
+
+# # Security & Authentication
+# SECRET_KEY_BASE=938939b1ae243dbca8364b42bbbfb2c21a1b9ced874cc060dd673d69da7cba58e53d3cffdd5eaecd77e3c23a4fdaa7fed9fdf17ac9838089809ae4ba5bdaffdd
+# OTP_SECRET=d30ffd303ef078666db31e7555757c22c01664d214d439dd153c24fcc609c31ff1ad3bc3ee6eff123e7c16c99bae59aaaf15a7ca9f6729e9bf2ebeefa37595da
+# VAPID_PRIVATE_KEY=EVTqPOWMjGgW33u5MrkOIqOifnUOF-bXfuNoI1qVGzc=
+# VAPID_PUBLIC_KEY=BAwCP66ysk5vhe0xqEuMHUgk_zKQVNwO9DT3D79mjluoCSVcjKYkRaRTLPWxAxu--_pUiKgZEZ3fciw0J5DR-fM=
+# SINGLE_USER_MODE=false
+
+# # Email Configuration
+# SMTP_PORT=25
+# SMTP_LOGIN=tatu200051@gmail.com
+# SMTP_PASSWORD=poqnwrgthkfcfnhs
+# SMTP_FROM_ADDRESS=notifications@snapi.emso.asia
+# SMTP_AUTH_METHOD=plain
+# SMTP_OPENSSL_VERIFY_MODE=none
+
+# # Service Tokens
+# TOKEN_CHAT=1M8QR42ElOQ92fk29SW4oxry5AOVZTMFDo6iVfbteSB
+# TOKEN_MARKETPLACE=WUQsogCw_1FLmDv3id5uBbbUpGP5SX2m1xZnwWvVwMw
+# TOKEN_PT=21fbd3b2e427d9b9bae405e6480695e6bd233e44
+# USER_ID_CHAT=cg8wgki46FyjDFNFb
+
+# # Application Settings
+# MALLOC_ARENA_MAX=2
+# MAX_THREADS=16
+# WEB_CONCURRENCY=2
+# STREAMING_CLUSTER_NUM=3
+
+# # Additional Services
+# KEY_PHONE_NUMBER=AIzaSyBhxXDIoTn5Cc4Q9wDGrOTK5XQTXdpv_so

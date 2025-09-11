@@ -1,0 +1,2 @@
+Fabricator(:account_request_certification) do
+end
