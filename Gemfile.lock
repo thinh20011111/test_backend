@@ -531,7 +531,7 @@ GEM
       rack (>= 1.0, < 4)
     rack-contrib (2.5.0)
       rack (< 4)
-    rack-cors (1.1.1)
+    rack-cors (2.0.2)
       rack (>= 2.0.0)
     rack-proxy (0.7.7)
       rack
@@ -909,7 +909,7 @@ DEPENDENCIES
   pundit (~> 2.1)
   rack (~> 2.2.3)
   rack-attack (~> 6.5)
-  rack-cors (~> 1.1)
+  rack-cors (~> 2.0)
   rails (~> 7.0.0)
   rails-controller-testing (~> 1.0)
   rails-i18n (~> 7.0, >= 7.0.8)
