@@ -603,7 +603,7 @@ GEM
     responders (3.1.1)
       actionpack (>= 5.2)
       railties (>= 5.2)
-    rexml (3.4.1)
+    rexml (3.4.4)
     rgeo (3.0.1)
     rgeo-activerecord (7.0.1)
       activerecord (>= 5.0)
@@ -920,7 +920,7 @@ DEPENDENCIES
   redi_search
   redis (~> 4.5)
   redis-namespace (~> 1.8)
-  rexml (~> 3.2)
+  rexml (~> 3.4)
   rqrcode (~> 2.1)
   rspec-rails (~> 5.0)
   rspec-sidekiq (~> 3.1)
