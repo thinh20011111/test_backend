@@ -3,7 +3,7 @@
 source 'https://rubygems.org'
 ruby '>= 2.5.0', '< 3.2.0'
 
-gem 'pkg-config', '~> 1.4'
+gem 'pkg-config', '~> 1.6'
 gem 'rexml', '~> 3.2'
 
 gem 'puma', '~> 5.5'
