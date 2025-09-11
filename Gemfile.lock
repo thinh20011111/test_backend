@@ -432,7 +432,7 @@ GEM
       logger
     mini_mime (1.1.5)
     mini_portile2 (2.8.8)
-    minitest (5.25.4)
+    minitest (5.25.5)
     msgpack (1.8.0)
     multi_json (1.15.0)
     net-http (0.6.0)
@@ -729,8 +729,8 @@ GEM
     stoplight (2.2.1)
     streamio-ffmpeg (3.0.2)
       multi_json (~> 1.8)
-    strong_migrations (0.8.0)
-      activerecord (>= 5.2)
+    strong_migrations (2.3.0)
+      activerecord (>= 7)
     sys-cpu (1.1.0)
       ffi (~> 1.1)
     sys-filesystem (1.5.3)
@@ -943,7 +943,7 @@ DEPENDENCIES
   stackprof
   stoplight (~> 2.2.1)
   streamio-ffmpeg
-  strong_migrations (~> 0.7)
+  strong_migrations (~> 2.3)
   sys-cpu
   sys-filesystem
   thor (~> 1.1)
