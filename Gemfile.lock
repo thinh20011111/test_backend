@@ -733,7 +733,7 @@ GEM
       activerecord (>= 5.2)
     sys-cpu (1.1.0)
       ffi (~> 1.1)
-    sys-filesystem (1.5.3)
+    sys-filesystem (1.5.5)
       ffi (~> 1.1)
     temple (0.10.3)
     terminal-table (4.0.0)
