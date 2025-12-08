@@ -114,7 +114,7 @@ group :production, :test do
   gem 'private_address_check', '~> 0.5'
 end
 
-gem 'faker', '~> 2.19'
+gem 'faker', '~> 3.5'
 group :test do
   gem 'capybara', '~> 3.36'
   gem 'climate_control', '~> 0.2'
