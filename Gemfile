@@ -45,7 +45,7 @@ gem 'omniauth-saml', '~> 1.10'
 gem 'omniauth', '~> 1.9'
 gem 'omniauth-rails_csrf_protection', '~> 0.1'
 
-gem 'color_diff', '~> 0.1'
+gem 'color_diff', '~> 0.2'
 gem 'discard', '~> 1.2'
 gem 'doorkeeper', '~> 5.5'
 gem 'jwt', '~> 2.8', '>= 2.8.1'
